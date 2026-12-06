@@ -1,0 +1,50 @@
+name: Update YouTube Channel Metrics
+
+on:
+  schedule:
+    # Every Monday at 09:00 KST (00:00 UTC)
+    - cron: '0 0 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-youtube-metrics
+  cancel-in-progress: false
+
+jobs:
+  update-metrics:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch YouTube Data API v3 metrics
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          if [ -z "$YOUTUBE_API_KEY" ]; then
+            echo "::error::YOUTUBE_API_KEY secret is not configured in GitHub repository settings."
+            exit 1
+          fi
+          python3 scripts/update_metrics.py
+
+      - name: Commit and push if data/metrics.json changed
+        run: |
+          if git diff --quiet -- data/metrics.json; then
+            echo "No changes in data/metrics.json — skipping commit."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/metrics.json
+          git commit -m "chore(metrics): update YouTube channel metrics [skip ci]"
+          git push

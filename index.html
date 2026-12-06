@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>달빛용병사무소 | Dalvit Mercenary Office — Official Hub &amp; Media Kit</title>
+  <meta name="description" content="스팀·인디 게임 큐레이션 채널 달빛용병사무소(Dalvit Mercenary Office) 공식 허브 및 비즈니스 미디어 킷.">
+  <meta name="theme-color" content="#0B0E14">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="달빛용병사무소 | Dalvit Mercenary Office">
+  <meta property="og:description" content="Sharp eyes for mechanics and true fun. Deep-dive Steam &amp; Indie game curation hub and B2B media kit.">
+
+  <!-- Inline SVG Favicon (Neo Dalvit Pixel Crescent) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B0E14'/%3E%3Crect x='2' y='2' width='28' height='28' rx='4' fill='none' stroke='%2338BDF8' stroke-opacity='0.35' stroke-width='1.5'/%3E%3Cpath d='M18 7h-4v2h-3v3H9v8h2v3h3v2h7v-2h2v-2h-5v-2h-2v-6h2v-2h4V9h-4V7z' fill='%2338BDF8'/%3E%3Crect x='21' y='9' width='3' height='3' fill='%238B5CF6'/%3E%3C/svg%3E">
+
+  <!-- Fonts: Pretendard (KR) + Inter (EN) + JetBrains Mono (HUD / Metrics) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body id="top">
+  <!-- Ambient Obsidian HUD Grid Layer -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow--cyan"></div>
+    <div class="bg-glow bg-glow--violet"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-link" aria-label="Dalvit Mercenary Office Home">
+        <!-- Optional PNG logo slot (renders cleanly only if assets/logo.png exists) -->
+        <img
+          id="brand-logo-img"
+          class="brand-logo-img"
+          src="./assets/logo.png"
+          alt="Dalvit Mercenary Office Logo"
+          decoding="async"
+        >
+        <!-- Default SVG Text Logo Fallback: DALVIT // OFFICE -->
+        <span class="brand-logo-fallback" id="brand-logo-fallback" aria-hidden="false">
+          <svg class="brand-emblem" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="1" y="1" width="22" height="22" rx="4" fill="#121722" stroke="rgba(56, 189, 248, 0.35)" stroke-width="1"/>
+            <path d="M13 5H10V7H8V9H6V15H8V17H10V19H15V17H17V15H13V13H11V11H13V9H16V7H13V5Z" fill="#38BDF8"/>
+            <rect x="16" y="6" width="2" height="2" fill="#8B5CF6"/>
+            <rect x="17" y="10" width="2" height="2" fill="#38BDF8" fill-opacity="0.7"/>
+          </svg>
+          <span class="brand-wordmark">
+            <span class="brand-wordmark__primary">DALVIT</span>
+            <span class="brand-wordmark__slash" aria-hidden="true">//</span>
+            <span class="brand-wordmark__secondary">OFFICE</span>
+          </span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#metrics" class="nav-link" data-i18n="nav.metrics">채널 지표</a>
+        <a href="#direction" class="nav-link" data-i18n="nav.direction">방향성</a>
+        <a href="#dispatches" class="nav-link" data-i18n="nav.dispatches">최신 영상</a>
+        <a href="#business" class="nav-link" data-i18n="nav.business">협업 문의</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="ko" aria-pressed="true">KR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Hero & Channel Identity -->
+    <section class="section hero-section" id="hero">
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="status-badge__code">[SYSTEM: ACTIVE]</span>
+            <span class="status-badge__role">STEAM &amp; INDIE GAME CURATOR</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="hero.title">달빛용병사무소</h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            "피지컬은 조금 닳았지만, 게임을 보는 눈은 여전히 날카롭습니다. 재밌으면 밤을 새워 파고들고, 아니면 미련 없이 철수합니다."
+          </p>
+
+          <div class="hero-ctas">
+            <a
+              id="hero-subscribe-btn"
+              class="btn btn-primary"
+              href="https://www.youtube.com/channel/UCflosI-CJYSD8Gp4qM9lW_Q/?sub_confirmation=1"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+              <span data-i18n="hero.ctaPrimary">유튜브 구독하기</span>
+            </a>
+
+            <a
+              class="btn btn-secondary"
+              href="#business"
+              data-smooth-scroll
+            >
+              <span data-i18n="hero.ctaSecondary">협업·스폰서 문의</span>
+              <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14"/>
+                <path d="m19 12-7 7-7-7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Tactical Channel Dossier HUD Panel -->
+        <aside class="hero-dossier hud-frame" aria-label="Channel profile overview">
+          <span class="hud-corners" aria-hidden="true"></span>
+          <div class="dossier-header">
+            <span class="mono-tag">DOSSIER // MEDIA_KIT_2026</span>
+            <span class="dossier-live">
+              <span class="status-dot status-dot--sm" aria-hidden="true"></span>
+              ONLINE
+            </span>
+          </div>
+
+          <dl class="dossier-list">
+            <div class="dossier-row">
+              <dt data-i18n="dossier.focusLabel">CURATION FOCUS</dt>
+              <dd data-i18n="dossier.focusValue">스팀 · 인디 · 메커니즘 심층 분석</dd>
+            </div>
+            <div class="dossier-row">
+              <dt data-i18n="dossier.cadenceLabel">CONTENT PIPELINE</dt>
+              <dd data-i18n="dossier.cadenceValue">주 4회 롱폼 + 쇼츠·릴스 멀티유즈</dd>
+            </div>
+            <div class="dossier-row">
+              <dt data-i18n="dossier.liveLabel">LIVE ECOSYSTEM</dt>
+              <dd data-i18n="dossier.liveValue">YouTube Live × SOOP 실시간 검증</dd>
+            </div>
+            <div class="dossier-row">
+              <dt data-i18n="dossier.bizLabel">B2B DESK</dt>
+              <dd>
+                <a href="#business" class="dossier-email" id="dossier-email-link" data-smooth-scroll>dalvit.biz@gmail.com</a>
+              </dd>
+            </div>
+          </dl>
+
+          <div class="dossier-footer">
+            <span class="dossier-chip">KR MARKET</span>
+            <span class="dossier-chip">GLOBAL INDIE</span>
+            <span class="dossier-chip dossier-chip--accent">STEAM CURATOR</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 2: Live Channel Metrics (4-Card HUD Dashboard) -->
+    <section class="section" id="metrics">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">01 // LIVE TELEMETRY</p>
+            <h2 class="section-title" data-i18n="metrics.title">라이브 채널 지표</h2>
+            <p class="section-desc" data-i18n="metrics.desc">
+              매주 자동 동기화되는 채널 성과와 검증된 핵심 오디언스 지표를 투명하게 공개합니다.
+            </p>
+          </div>
+          <div class="updated-pill" id="metrics-updated-pill" aria-live="polite">
+            <span class="updated-pill__dot" aria-hidden="true"></span>
+            <span>Updated: <time id="metrics-updated-date">2026-12-06</time></span>
+          </div>
+        </div>
+
+        <!-- Dynamically rendered by app.js (respects config.showSubscribers === false) -->
+        <div class="metrics-grid" id="metrics-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: Curation Direction (3-Column Bento Grid) -->
+    <section class="section" id="direction">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">02 // CURATION ARCHITECTURE</p>
+            <h2 class="section-title" data-i18n="direction.title">채널 방향성</h2>
+            <p class="section-desc" data-i18n="direction.desc">
+              단순 신작 소개를 넘어, 게임의 본질적인 재미를 발굴하고 전 채널로 확산하는 구조적 큐레이션 시스템을 운영합니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card 1: Beyond the Obvious -->
+          <article class="bento-card hud-frame bento-card--gold">
+            <span class="hud-corners" aria-hidden="true"></span>
+            <div class="bento-card__top">
+              <span class="bento-index">DIR // 01</span>
+              <span class="bento-icon bento-icon--gold" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <polygon points="12 7 14.5 12 12 17 9.5 12 12 7"/>
+                </svg>
+              </span>
+            </div>
+            <p class="bento-en-label">Beyond the Obvious</p>
+            <h3 class="bento-title" data-i18n="direction.card1Title">뻔한 압긍 탈피</h3>
+            <p class="bento-body" data-i18n="direction.card1Body">
+              대형작·유행작 나열 대신 독특한 메커니즘과 숨은 명작을 발굴하는 격주 특별 기획.
+            </p>
+            <div class="bento-tags">
+              <span class="mini-tag" data-i18n="direction.card1Tag1">격주 특별 기획</span>
+              <span class="mini-tag" data-i18n="direction.card1Tag2">숨은 명작 발굴</span>
+            </div>
+          </article>
+
+          <!-- Card 2: Full-Funnel Content Loop -->
+          <article class="bento-card hud-frame bento-card--cyan">
+            <span class="hud-corners" aria-hidden="true"></span>
+            <div class="bento-card__top">
+              <span class="bento-index">DIR // 02</span>
+              <span class="bento-icon bento-icon--cyan" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 2l4 4-4 4"/>
+                  <path d="M3 11V9a4 4 0 0 1 4-4h14"/>
+                  <path d="M7 22l-4-4 4-4"/>
+                  <path d="M21 13v2a4 4 0 0 1-4 4H3"/>
+                </svg>
+              </span>
+            </div>
+            <p class="bento-en-label">Full-Funnel Content Loop</p>
+            <h3 class="bento-title" data-i18n="direction.card2Title">롱폼·쇼츠·릴스 순환</h3>
+            <p class="bento-body" data-i18n="direction.card2Body">
+              주 4회 롱폼 리뷰·TOP 10 선공개 후, 파생 쇼츠와 인스타그램 릴스로 유입을 극대화하는 멀티유즈 전략.
+            </p>
+            <div class="bento-tags">
+              <span class="mini-tag" data-i18n="direction.card2Tag1">주 4회 롱폼</span>
+              <span class="mini-tag" data-i18n="direction.card2Tag2">쇼츠·릴스 확산</span>
+            </div>
+          </article>
+
+          <!-- Card 3: Live x VOD Ecosystem -->
+          <article class="bento-card hud-frame bento-card--violet">
+            <span class="hud-corners" aria-hidden="true"></span>
+            <div class="bento-card__top">
+              <span class="bento-index">DIR // 03</span>
+              <span class="bento-icon bento-icon--violet" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/>
+                  <path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/>
+                  <circle cx="12" cy="12" r="2"/>
+                  <path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/>
+                  <path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/>
+                </svg>
+              </span>
+            </div>
+            <p class="bento-en-label">Live × VOD Ecosystem</p>
+            <h3 class="bento-title" data-i18n="direction.card3Title">유튜브 &amp; SOOP 라이브</h3>
+            <p class="bento-body" data-i18n="direction.card3Body">
+              실시간 플레이 검증과 공개 다시보기 아카이브를 통한 진정성 있는 게임 검증.
+            </p>
+            <div class="bento-tags">
+              <span class="mini-tag" data-i18n="direction.card3Tag1">실시간 플레이 검증</span>
+              <span class="mini-tag" data-i18n="direction.card3Tag2">공개 VOD 아카이브</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Latest Dispatches (Auto-Synced Latest 3 Videos) -->
+    <section class="section" id="dispatches">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">03 // LATEST DISPATCHES</p>
+            <h2 class="section-title" data-i18n="dispatches.title">최신 업로드 영상</h2>
+            <p class="section-desc" data-i18n="dispatches.desc">
+              유튜브 채널의 최신 큐레이션 및 리뷰 업로드 3편을 자동으로 불러옵니다.
+            </p>
+          </div>
+          <a
+            id="dispatches-all-link"
+            class="section-link"
+            href="https://www.youtube.com/channel/UCflosI-CJYSD8Gp4qM9lW_Q/videos"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span data-i18n="dispatches.viewAll">채널 전체 보기</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="dispatches-grid" id="dispatches-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Section 5: Business & Collaboration (B2B Media Kit) -->
+    <section class="section" id="business">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">04 // B2B MEDIA KIT</p>
+            <h2 class="section-title" data-i18n="business.title">비즈니스 &amp; 협업 안내</h2>
+            <p class="section-desc" data-i18n="business.desc">
+              국내외 인디 게임 개발사·퍼블리셔를 위한 맞춤형 협업 패키지입니다. 세부 범위와 일정은 메일로 유연하게 협의합니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="packages-grid">
+          <article class="package-card">
+            <div class="package-card__head">
+              <span class="package-code">PKG // 01</span>
+              <span class="package-badge" data-i18n="business.pkg1Badge">LONG-FORM</span>
+            </div>
+            <h3 class="package-title">Dedicated Review</h3>
+            <p class="package-subtitle" data-i18n="business.pkg1Sub">단독 집중 리뷰 롱폼</p>
+            <p class="package-desc" data-i18n="business.pkg1Desc">
+              핵심 게임플레이 루프와 메커니즘의 강점을 깊이 있게 분석해 한국 스팀 게이머에게 명확한 구매 동기를 전달합니다.
+            </p>
+            <ul class="package-list">
+              <li data-i18n="business.pkg1Item1">게임 본연의 재미·시스템 중심 심층 구성</li>
+              <li data-i18n="business.pkg1Item2">스팀 상점 페이지 및 찜하기(Wishlist) 링크 고정</li>
+              <li data-i18n="business.pkg1Item3">한국어 시청자 맞춤 패키징(제목·썸네일)</li>
+            </ul>
+          </article>
+
+          <article class="package-card">
+            <div class="package-card__head">
+              <span class="package-code">PKG // 02</span>
+              <span class="package-badge package-badge--green" data-i18n="business.pkg2Badge">LIVE STREAM</span>
+            </div>
+            <h3 class="package-title">Live Showcase</h3>
+            <p class="package-subtitle" data-i18n="business.pkg2Sub">유튜브 &amp; SOOP 실시간 플레이</p>
+            <p class="package-desc" data-i18n="business.pkg2Desc">
+              유튜브 라이브와 SOOP 동시 송출을 통해 실제 플레이 감각을 시청자와 실시간으로 검증하고 소통합니다.
+            </p>
+            <ul class="package-list">
+              <li data-i18n="business.pkg2Item1">유튜브 라이브 &amp; SOOP 실시간 플레이 시연</li>
+              <li data-i18n="business.pkg2Item2">데모·얼리액세스·정식 출시 빌드 현장 피드백</li>
+              <li data-i18n="business.pkg2Item3">방송 종료 후 공개 다시보기 아카이브 유지</li>
+            </ul>
+          </article>
+
+          <article class="package-card">
+            <div class="package-card__head">
+              <span class="package-code">PKG // 03</span>
+              <span class="package-badge package-badge--violet" data-i18n="business.pkg3Badge">MULTI-USE</span>
+            </div>
+            <h3 class="package-title">Short-Form Amplification</h3>
+            <p class="package-subtitle" data-i18n="business.pkg3Sub">파생 쇼츠 + 인스타 릴스 멀티유즈</p>
+            <p class="package-desc" data-i18n="business.pkg3Desc">
+              본편의 핵심 하이라이트를 세로형 숏폼으로 재가공해 유튜브 쇼츠와 인스타그램 릴스로 동시 확산합니다.
+            </p>
+            <ul class="package-list">
+              <li data-i18n="business.pkg3Item1">고밀도 핵심 훅 기반 파생 유튜브 쇼츠 제작</li>
+              <li data-i18n="business.pkg3Item2">인스타그램 릴스(@dalvit.office) 동시 배포</li>
+              <li data-i18n="business.pkg3Item3">개발사 공식 계정 태그 및 본편 유입 브리지</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Business Contact Card -->
+        <div class="contact-card hud-frame">
+          <span class="hud-corners" aria-hidden="true"></span>
+          <div class="contact-card__info">
+            <span class="mono-tag mono-tag--cyan">BUSINESS CONTACT // DIRECT DESK</span>
+            <p class="contact-email" id="business-email-display">dalvit.biz@gmail.com</p>
+            <p class="contact-note" data-i18n="business.contactNote">
+              스팀 키(Steam Key), 데모 빌드, 프리뷰 엠바고, 스폰서십 및 브랜디드 협업 문의를 환영합니다. (한국어 / English 대응)
+            </p>
+          </div>
+
+          <div class="contact-card__actions">
+            <button type="button" class="btn btn-primary" id="copy-email-btn">
+              <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+              </svg>
+              <span id="copy-email-label" data-i18n="business.copyEmail">이메일 복사</span>
+            </button>
+
+            <a class="btn btn-secondary" id="mailto-btn" href="mailto:dalvit.biz@gmail.com">
+              <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              <span data-i18n="business.sendEmail">메일 보내기</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 6: Channel Hub Footer (Strictly 3 Official Platforms Only) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-wordmark">
+          <span class="brand-wordmark__primary">DALVIT</span>
+          <span class="brand-wordmark__slash" aria-hidden="true">//</span>
+          <span class="brand-wordmark__secondary">OFFICE</span>
+        </div>
+        <p class="footer-copy">© 2026 Dalvit Mercenary Office. Built for Steam &amp; Indie Gamers.</p>
+      </div>
+
+      <div class="footer-links" aria-label="Official channel links">
+        <a
+          class="social-btn"
+          href="https://www.youtube.com/channel/UCflosI-CJYSD8Gp4qM9lW_Q/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          </svg>
+          <span>YouTube</span>
+        </a>
+
+        <a
+          class="social-btn"
+          href="https://www.sooplive.com/station/dalvit"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="3"/>
+            <polygon points="10 9 15 12 10 15 10 9" fill="currentColor" stroke="none"/>
+          </svg>
+          <span>SOOP Live</span>
+        </a>
+
+        <a
+          class="social-btn"
+          href="https://www.instagram.com/dalvit.office/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+          </svg>
+          <span>Instagram (Reels)</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="toast-message"></span>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

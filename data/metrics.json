@@ -1,0 +1,35 @@
+{
+  "auto": {
+    "viewCount": 118420,
+    "videoCount": 54,
+    "updatedAt": "2026-12-06T09:00:00+09:00",
+    "latestVideos": [
+      {
+        "id": "seed-01",
+        "title": "뻔한 압긍은 뺐습니다｜독특한 시스템 하나로 밤새게 만든 스팀 숨은 명작 TOP 10",
+        "thumbnail": "",
+        "publishedAt": "2026-12-03T04:30:00Z",
+        "url": "https://www.youtube.com/channel/UCflosI-CJYSD8Gp4qM9lW_Q/videos"
+      },
+      {
+        "id": "seed-02",
+        "title": "첫 30분 만에 감이 왔습니다｜메커니즘 완성도로 승부하는 신작 인디 덱빌딩 집중 리뷰",
+        "thumbnail": "",
+        "publishedAt": "2026-11-30T09:00:00Z",
+        "url": "https://www.youtube.com/channel/UCflosI-CJYSD8Gp4qM9lW_Q/videos"
+      },
+      {
+        "id": "seed-03",
+        "title": "할인 때 안 사면 손해｜지금 스팀에서 가장 저평가된 전략·로그라이크 추천 큐레이션",
+        "thumbnail": "",
+        "publishedAt": "2026-11-27T04:30:00Z",
+        "url": "https://www.youtube.com/channel/UCflosI-CJYSD8Gp4qM9lW_Q/videos"
+      }
+    ]
+  },
+  "manual": {
+    "watchTimeHours": "1,800h+",
+    "topCurationViews": "35,000+",
+    "browseTrafficPct": "67.5%"
+  }
+}
