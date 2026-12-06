@@ -80,9 +80,9 @@
 
       "metrics.title": "라이브 채널 지표",
       "metrics.desc":
-        "매주 자동 동기화되는 채널 성과와 검증된 핵심 오디언스 지표를 투명하게 공개합니다.",
+        "매일 자동 동기화되는 채널 성과와 검증된 핵심 오디언스 지표를 투명하게 공개합니다.",
       "metrics.viewsLabel": "누적 조회수",
-      "metrics.viewsSub": "YouTube Data API 주간 자동 집계",
+      "metrics.viewsSub": "YouTube Data API 매일 자동 집계",
       "metrics.watchLabel": "누적 시청시간",
       "metrics.watchSub": "롱폼 중심의 깊은 몰입 시청 성과",
       "metrics.topLabel": "대표 큐레이션 성과",
@@ -90,7 +90,7 @@
       "metrics.browseLabel": "탐색 유입 비중",
       "metrics.browseSub": "알고리즘 홈·탐색 추천 기반 유입력",
       "metrics.subsLabel": "구독자 수",
-      "metrics.subsSub": "YouTube Data API 주간 자동 집계",
+      "metrics.subsSub": "YouTube Data API 매일 자동 집계",
 
       "direction.title": "채널 방향성",
       "direction.desc":
@@ -180,9 +180,9 @@
 
       "metrics.title": "Live Channel Metrics",
       "metrics.desc":
-        "Weekly auto-synced YouTube telemetry alongside verified long-form retention and discovery benchmarks.",
+        "Daily auto-synced YouTube telemetry alongside verified long-form retention and discovery benchmarks.",
       "metrics.viewsLabel": "Total Channel Views",
-      "metrics.viewsSub": "Auto-synced weekly via YouTube Data API",
+      "metrics.viewsSub": "Auto-synced daily via YouTube Data API",
       "metrics.watchLabel": "Total Watch Time",
       "metrics.watchSub": "High-retention long-form viewing depth",
       "metrics.topLabel": "Top Curation Hit",
@@ -190,7 +190,7 @@
       "metrics.browseLabel": "Browse Traffic Share",
       "metrics.browseSub": "Strong algorithmic Home & Browse discovery",
       "metrics.subsLabel": "Subscribers",
-      "metrics.subsSub": "Auto-synced weekly via YouTube Data API",
+      "metrics.subsSub": "Auto-synced daily via YouTube Data API",
 
       "direction.title": "Curation Direction",
       "direction.desc":
