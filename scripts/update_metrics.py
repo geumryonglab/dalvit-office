@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
 """Sync YouTube channel metrics into data/metrics.json.
 
-Fetches cumulative channel statistics and the latest 3 uploads via YouTube Data
-API v3 using only the Python 3 standard library. Strictly updates the `auto`
-section while preserving the `manual` section untouched.
+Fetches cumulative channel statistics and the latest 3 long-form uploads
+(excluding YouTube Shorts and upcoming/live broadcasts) via YouTube Data API v3
+using only the Python 3 standard library. Strictly updates the `auto` section
+while preserving the `manual` section untouched.
 """
 
 from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.parse
@@ -23,6 +25,16 @@ KST = timezone(timedelta(hours=9))
 ROOT_DIR = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT_DIR / "data" / "config.json"
 METRICS_PATH = ROOT_DIR / "data" / "metrics.json"
+
+TARGET_VIDEO_COUNT = 3
+SHORTS_MAX_SECONDS = 180  # YouTube Shorts can be up to 3 minutes (180s)
+MAX_PLAYLIST_PAGES = 3
+PLAYLIST_PAGE_SIZE = 25
+
+ISO_DURATION_RE = re.compile(
+    r"^P(?:(?P<days>\d+)D)?(?:T(?:(?P<hours>\d+)H)?(?:(?P<minutes>\d+)M)?(?:(?P<seconds>\d+)S)?)?$"
+)
+SHORTS_TAG_RE = re.compile(r"(?i)(?:^|\s)#(?:shorts|쇼츠)(?:\b|$)")
 
 DEFAULT_MANUAL = {
     "watchTimeHours": "1,800h+",
@@ -57,12 +69,109 @@ def api_get(endpoint: str, params: dict[str, Any]) -> dict[str, Any]:
         raise RuntimeError(f"YouTube API network error on {endpoint}: {exc.reason}") from None
 
 
+def parse_iso8601_duration(duration: str) -> int:
+    """Convert YouTube ISO-8601 duration (e.g. 'PT12M34S') to total seconds."""
+    if not duration:
+        return 0
+    match = ISO_DURATION_RE.match(duration.strip())
+    if not match:
+        return 0
+    days = int(match.group("days") or 0)
+    hours = int(match.group("hours") or 0)
+    minutes = int(match.group("minutes") or 0)
+    seconds = int(match.group("seconds") or 0)
+    return days * 86400 + hours * 3600 + minutes * 60 + seconds
+
+
+def is_longform_video(video_item: dict[str, Any], *, min_seconds: int = SHORTS_MAX_SECONDS) -> bool:
+    """Return True if the video is a published long-form upload (not a Short or live/upcoming)."""
+    snippet = video_item.get("snippet") or {}
+    content_details = video_item.get("contentDetails") or {}
+
+    live_state = str(snippet.get("liveBroadcastContent") or "none").lower()
+    if live_state != "none":
+        return False
+
+    title = str(snippet.get("title") or "")
+    if SHORTS_TAG_RE.search(title) or "#shorts" in title.lower() or "#쇼츠" in title:
+        return False
+
+    duration_sec = parse_iso8601_duration(str(content_details.get("duration") or ""))
+    if duration_sec <= min_seconds:
+        return False
+
+    return True
+
+
 def pick_thumbnail(thumbnails: dict[str, Any], video_id: str) -> str:
     for key in ("maxres", "standard", "high", "medium", "default"):
         entry = thumbnails.get(key)
         if isinstance(entry, dict) and entry.get("url"):
             return str(entry["url"])
     return f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"
+
+
+def to_video_record(video_item: dict[str, Any]) -> dict[str, str]:
+    video_id = str(video_item.get("id") or "")
+    snippet = video_item.get("snippet") or {}
+    return {
+        "id": video_id,
+        "title": str(snippet.get("title") or "").strip(),
+        "thumbnail": pick_thumbnail(snippet.get("thumbnails") or {}, video_id),
+        "publishedAt": str(snippet.get("publishedAt") or ""),
+        "url": f"https://www.youtube.com/watch?v={video_id}",
+    }
+
+
+def fetch_latest_longform_videos(uploads_playlist_id: str, api_key: str) -> list[dict[str, str]]:
+    """Fetch the 3 most recent long-form uploads from the channel uploads playlist."""
+    longform_videos: list[dict[str, str]] = []
+    seen_ids: set[str] = set()
+    page_token: str | None = None
+
+    for _ in range(MAX_PLAYLIST_PAGES):
+        params: dict[str, Any] = {
+            "part": "snippet",
+            "playlistId": uploads_playlist_id,
+            "maxResults": PLAYLIST_PAGE_SIZE,
+            "key": api_key,
+        }
+        if page_token:
+            params["pageToken"] = page_token
+
+        playlist_resp = api_get("playlistItems", params)
+        candidate_ids: list[str] = []
+        for item in playlist_resp.get("items") or []:
+            snippet = item.get("snippet") or {}
+            video_id = (snippet.get("resourceId") or {}).get("videoId")
+            if video_id and video_id not in seen_ids:
+                seen_ids.add(str(video_id))
+                candidate_ids.append(str(video_id))
+
+        if candidate_ids:
+            videos_resp = api_get(
+                "videos",
+                {
+                    "part": "snippet,contentDetails",
+                    "id": ",".join(candidate_ids),
+                    "key": api_key,
+                },
+            )
+            by_id = {str(v.get("id")): v for v in (videos_resp.get("items") or []) if v.get("id")}
+            for vid in candidate_ids:
+                video_item = by_id.get(vid)
+                if not video_item:
+                    continue
+                if is_longform_video(video_item):
+                    longform_videos.append(to_video_record(video_item))
+                    if len(longform_videos) >= TARGET_VIDEO_COUNT:
+                        return longform_videos[:TARGET_VIDEO_COUNT]
+
+        page_token = playlist_resp.get("nextPageToken")
+        if not page_token:
+            break
+
+    return longform_videos[:TARGET_VIDEO_COUNT]
 
 
 def fetch_auto_metrics(
@@ -95,32 +204,7 @@ def fetch_auto_metrics(
     if not uploads_playlist_id:
         raise RuntimeError(f"Missing uploads playlist ID for channelId={channel_id}")
 
-    playlist_resp = api_get(
-        "playlistItems",
-        {
-            "part": "snippet",
-            "playlistId": uploads_playlist_id,
-            "maxResults": 3,
-            "key": api_key,
-        },
-    )
-
-    latest_videos: list[dict[str, str]] = []
-    for item in (playlist_resp.get("items") or [])[:3]:
-        snippet = item.get("snippet") or {}
-        video_id = (snippet.get("resourceId") or {}).get("videoId")
-        if not video_id:
-            continue
-        latest_videos.append(
-            {
-                "id": str(video_id),
-                "title": str(snippet.get("title") or "").strip(),
-                "thumbnail": pick_thumbnail(snippet.get("thumbnails") or {}, str(video_id)),
-                "publishedAt": str(snippet.get("publishedAt") or ""),
-                "url": f"https://www.youtube.com/watch?v={video_id}",
-            }
-        )
-
+    latest_videos = fetch_latest_longform_videos(uploads_playlist_id, api_key)
     timestamp = (now or datetime.now(KST)).astimezone(KST).strftime("%Y-%m-%dT%H:%M:%S+09:00")
 
     auto_payload: dict[str, Any] = {
@@ -193,7 +277,7 @@ def main() -> int:
     print(
         f"[OK] Updated data/metrics.json "
         f"(views={auto['viewCount']}, videos={auto['videoCount']}, "
-        f"latest={len(auto['latestVideos'])}, updatedAt={auto['updatedAt']})"
+        f"latest_longform={len(auto['latestVideos'])}, updatedAt={auto['updatedAt']})"
     )
     return 0
 
