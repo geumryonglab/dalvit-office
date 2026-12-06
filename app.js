@@ -146,9 +146,11 @@
         "스팀 키(Steam Key), 데모 빌드, 프리뷰 엠바고, 스폰서십 및 브랜디드 협업 문의를 환영합니다. (한국어 / English 대응)",
       "business.copyEmail": "이메일 복사",
       "business.copied": "복사 완료 ✓",
-      "business.sendEmail": "메일 보내기",
+      "business.gmailCompose": "Gmail 작성 ↗",
+      "business.sendEmail": "메일 앱 열기",
       "business.mailSubject": "[달빛용병사무소] 협업 / 스폰서십 문의",
       "toast.copied": "이메일 복사 완료: ",
+      "toast.mailtoFallback": "기본 메일 앱이 연결되지 않아 이메일을 복사했습니다: ",
       "toast.copyFailed": "복사에 실패했습니다. 직접 선택해 복사해 주세요.",
     },
     en: {
@@ -243,9 +245,11 @@
         "Steam keys, demo builds, preview embargoes, sponsorships, and custom campaigns welcome. Inquiries accepted in English or Korean.",
       "business.copyEmail": "Copy Email",
       "business.copied": "Copied ✓",
-      "business.sendEmail": "Send Email",
+      "business.gmailCompose": "Open in Gmail ↗",
+      "business.sendEmail": "Mail App",
       "business.mailSubject": "[Dalvit Office] Business / Collaboration Inquiry",
       "toast.copied": "Email copied: ",
+      "toast.mailtoFallback": "No default mail app detected — email copied: ",
       "toast.copyFailed": "Copy failed. Please select and copy the email manually.",
     },
   };
@@ -363,9 +367,17 @@
     if (dossierEmail) dossierEmail.textContent = email;
 
     const mailtoBtn = document.getElementById("mailto-btn");
+    const subject = encodeURIComponent(t("business.mailSubject"));
     if (mailtoBtn) {
-      const subject = encodeURIComponent(t("business.mailSubject"));
       mailtoBtn.setAttribute("href", `mailto:${email}?subject=${subject}`);
+    }
+
+    const gmailBtn = document.getElementById("gmail-btn");
+    if (gmailBtn) {
+      gmailBtn.setAttribute(
+        "href",
+        `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}&su=${subject}`
+      );
     }
 
     const heroSubBtn = document.getElementById("hero-subscribe-btn");
@@ -729,6 +741,37 @@
     });
   }
 
+  function initMailtoFallback() {
+    const mailtoBtn = document.getElementById("mailto-btn");
+    if (!mailtoBtn) return;
+
+    mailtoBtn.addEventListener("click", () => {
+      const email = state.config.businessEmail || FALLBACK_CONFIG.businessEmail;
+      let leftWindow = false;
+
+      const onBlurOrHide = () => {
+        leftWindow = true;
+      };
+
+      window.addEventListener("blur", onBlurOrHide, { once: true });
+      document.addEventListener("visibilitychange", onBlurOrHide, { once: true });
+
+      window.setTimeout(async () => {
+        window.removeEventListener("blur", onBlurOrHide);
+        document.removeEventListener("visibilitychange", onBlurOrHide);
+
+        if (!leftWindow && document.hasFocus()) {
+          try {
+            await copyText(email);
+            showToast(`${t("toast.mailtoFallback")}${email}`);
+          } catch (_err) {
+            showToast(t("toast.copyFailed"));
+          }
+        }
+      }, 750);
+    });
+  }
+
   function initLanguageToggle() {
     try {
       const saved = window.localStorage.getItem("dalvit_lang");
@@ -779,6 +822,7 @@
     initLogoFallback();
     initLanguageToggle();
     initCopyEmail();
+    initMailtoFallback();
     initSmoothScroll();
 
     const [configData, metricsData] = await Promise.all([

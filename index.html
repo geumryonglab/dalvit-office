@@ -416,12 +416,26 @@
               <span id="copy-email-label" data-i18n="business.copyEmail">이메일 복사</span>
             </button>
 
-            <a class="btn btn-secondary" id="mailto-btn" href="mailto:dalvit.biz@gmail.com">
+            <a
+              class="btn btn-secondary"
+              id="gmail-btn"
+              href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=dalvit.biz@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect width="20" height="16" x="2" y="4" rx="2"/>
                 <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
               </svg>
-              <span data-i18n="business.sendEmail">메일 보내기</span>
+              <span data-i18n="business.gmailCompose">Gmail 작성 ↗</span>
+            </a>
+
+            <a class="btn btn-secondary" id="mailto-btn" href="mailto:dalvit.biz@gmail.com">
+              <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 2 11 13"/>
+                <path d="m22 2-7 20-4-9-9-4 20-7Z"/>
+              </svg>
+              <span data-i18n="business.sendEmail">메일 앱 열기</span>
             </a>
           </div>
         </div>
