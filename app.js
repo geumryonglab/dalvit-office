@@ -71,7 +71,7 @@
       "dossier.focusLabel": "CURATION FOCUS",
       "dossier.focusValue": "스팀 · 인디 · 메커니즘 심층 분석",
       "dossier.cadenceLabel": "CONTENT PIPELINE",
-      "dossier.cadenceValue": "주 4회 롱폼 + 쇼츠·릴스 멀티유즈",
+      "dossier.cadenceValue": "주 3~4회 롱폼 + 쇼츠·릴스 멀티유즈",
       "dossier.liveLabel": "LIVE ECOSYSTEM",
       "dossier.liveValue": "YouTube Live × SOOP 실시간 검증",
       "dossier.bizLabel": "B2B DESK",
@@ -100,8 +100,8 @@
       "direction.card1Tag2": "숨은 명작 발굴",
       "direction.card2Title": "롱폼·쇼츠·릴스 순환",
       "direction.card2Body":
-        "주 4회 롱폼 리뷰·TOP 10 선공개 후, 파생 쇼츠와 인스타그램 릴스로 유입을 극대화하는 멀티유즈 전략.",
-      "direction.card2Tag1": "주 4회 롱폼",
+        "주 3~4회 롱폼 리뷰·TOP 10 선공개 후, 파생 쇼츠와 인스타그램 릴스로 유입을 극대화하는 멀티유즈 전략.",
+      "direction.card2Tag1": "주 3~4회 롱폼",
       "direction.card2Tag2": "쇼츠·릴스 확산",
       "direction.card3Title": "유튜브 & SOOP 라이브",
       "direction.card3Body":
@@ -167,7 +167,7 @@
       "dossier.focusLabel": "CURATION FOCUS",
       "dossier.focusValue": "Steam · Indie · Deep Mechanics Analysis",
       "dossier.cadenceLabel": "CONTENT PIPELINE",
-      "dossier.cadenceValue": "4x Weekly Long-Form + Shorts & Reels",
+      "dossier.cadenceValue": "3–4x Weekly Long-Form + Shorts & Reels",
       "dossier.liveLabel": "LIVE ECOSYSTEM",
       "dossier.liveValue": "YouTube Live × SOOP Hands-On Play",
       "dossier.bizLabel": "B2B DESK",
@@ -196,8 +196,8 @@
       "direction.card1Tag2": "HIDDEN GEMS",
       "direction.card2Title": "Full-Funnel Content Loop",
       "direction.card2Body":
-        "Four weekly long-form reviews and TOP 10 curations amplified across derivative YouTube Shorts and Instagram Reels.",
-      "direction.card2Tag1": "4X WEEKLY LONG-FORM",
+        "3–4 weekly long-form reviews and TOP 10 curations amplified across derivative YouTube Shorts and Instagram Reels.",
+      "direction.card2Tag1": "3–4X WEEKLY LONG-FORM",
       "direction.card2Tag2": "SHORTS + REELS",
       "direction.card3Title": "Live × VOD Ecosystem",
       "direction.card3Body":
