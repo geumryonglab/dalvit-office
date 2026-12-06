@@ -62,6 +62,7 @@
       "nav.dispatches": "최신 영상",
       "nav.business": "협업 문의",
 
+      "hero.hostTag": "HOST // 금단장 · GUILD MASTER",
       "hero.title": "달빛용병사무소",
       "hero.subtitle":
         "\"피지컬은 조금 닳았지만, 게임을 보는 눈은 여전히 날카롭습니다. 재밌으면 밤을 새워 파고들고, 아니면 미련 없이 철수합니다.\"",
@@ -158,6 +159,7 @@
       "nav.dispatches": "Dispatches",
       "nav.business": "Business",
 
+      "hero.hostTag": "HOST // GEUMDANJANG · GUILD MASTER",
       "hero.title": "Dalvit Mercenary Office",
       "hero.subtitle":
         "\"Sharp eyes for mechanics and true fun. Deep-dive Steam & Indie game curation for Korean gamers.\"",

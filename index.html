@@ -12,8 +12,8 @@
   <meta property="og:title" content="달빛용병사무소 | Dalvit Mercenary Office">
   <meta property="og:description" content="Sharp eyes for mechanics and true fun. Deep-dive Steam &amp; Indie game curation hub and B2B media kit.">
 
-  <!-- Inline SVG Favicon (Neo Dalvit Pixel Crescent) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B0E14'/%3E%3Crect x='2' y='2' width='28' height='28' rx='4' fill='none' stroke='%2338BDF8' stroke-opacity='0.35' stroke-width='1.5'/%3E%3Cpath d='M18 7h-4v2h-3v3H9v8h2v3h3v2h7v-2h2v-2h-5v-2h-2v-6h2v-2h4V9h-4V7z' fill='%2338BDF8'/%3E%3Crect x='21' y='9' width='3' height='3' fill='%238B5CF6'/%3E%3C/svg%3E">
+  <!-- Official D-Plan Pixel Crescent Favicon -->
+  <link rel="icon" type="image/png" href="./assets/pixel-moon.png">
 
   <!-- Fonts: Pretendard (KR) + Inter (EN) + JetBrains Mono (HUD / Metrics) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,14 +44,16 @@
           alt="Dalvit Mercenary Office Logo"
           decoding="async"
         >
-        <!-- Default SVG Text Logo Fallback: DALVIT // OFFICE -->
+        <!-- Official Pixel Moon Emblem + Text Wordmark (Fallback when assets/logo.png is absent) -->
         <span class="brand-logo-fallback" id="brand-logo-fallback" aria-hidden="false">
-          <svg class="brand-emblem" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect x="1" y="1" width="22" height="22" rx="4" fill="#121722" stroke="rgba(56, 189, 248, 0.35)" stroke-width="1"/>
-            <path d="M13 5H10V7H8V9H6V15H8V17H10V19H15V17H17V15H13V13H11V11H13V9H16V7H13V5Z" fill="#38BDF8"/>
-            <rect x="16" y="6" width="2" height="2" fill="#8B5CF6"/>
-            <rect x="17" y="10" width="2" height="2" fill="#38BDF8" fill-opacity="0.7"/>
-          </svg>
+          <img
+            class="brand-emblem-img"
+            src="./assets/pixel-moon.png"
+            width="28"
+            height="28"
+            alt=""
+            decoding="async"
+          >
           <span class="brand-wordmark">
             <span class="brand-wordmark__primary">DALVIT</span>
             <span class="brand-wordmark__slash" aria-hidden="true">//</span>
@@ -77,9 +79,19 @@
   </header>
 
   <main>
-    <!-- Section 1: Hero & Channel Identity -->
+    <!-- Section 1: Hero & Channel Identity (Re-Edited PC/Mobile D-Plan Outro Backdrop) -->
     <section class="section hero-section" id="hero">
+      <picture class="hero-backdrop" aria-hidden="true">
+        <source media="(max-width: 768px)" srcset="./assets/hero-bg-mobile.webp">
+        <img src="./assets/hero-bg-pc.webp" alt="" decoding="async" fetchpriority="high">
+      </picture>
+
       <div class="container hero-layout">
+        <!-- Responsive Floating Official D-Plan Pixel Crescent Moon (Unobstructed Sky Placement) -->
+        <div class="hero-moon-crest" aria-hidden="true">
+          <img src="./assets/pixel-moon.png" width="96" height="96" alt="" decoding="async">
+        </div>
+
         <div class="hero-content">
           <div class="status-badge">
             <span class="status-dot" aria-hidden="true"></span>
@@ -87,7 +99,23 @@
             <span class="status-badge__role">STEAM &amp; INDIE GAME CURATOR</span>
           </div>
 
-          <h1 class="hero-title" data-i18n="hero.title">달빛용병사무소</h1>
+          <div class="hero-identity">
+            <div class="host-avatar-wrap">
+              <img
+                class="host-avatar"
+                src="./assets/profile-geumdanjang.webp"
+                alt="금단장 프로필"
+                width="80"
+                height="80"
+                decoding="async"
+              >
+              <span class="host-avatar__status" aria-hidden="true"></span>
+            </div>
+            <div class="hero-identity__text">
+              <span class="host-role-tag" data-i18n="hero.hostTag">HOST // 금단장 · GUILD MASTER</span>
+              <h1 class="hero-title" data-i18n="hero.title">달빛용병사무소</h1>
+            </div>
+          </div>
 
           <p class="hero-subtitle" data-i18n="hero.subtitle">
             "피지컬은 조금 닳았지만, 게임을 보는 눈은 여전히 날카롭습니다. 재밌으면 밤을 새워 파고들고, 아니면 미련 없이 철수합니다."
