@@ -68,6 +68,7 @@
         "\"피지컬은 조금 닳았지만, 게임을 보는 눈은 여전히 날카롭습니다. 재밌으면 밤을 새워 파고들고, 아니면 미련 없이 철수합니다.\"",
       "hero.ctaPrimary": "유튜브 구독하기",
       "hero.ctaSecondary": "협업·스폰서 문의",
+      "hero.channelsLabel": "공식 채널",
 
       "dossier.focusLabel": "CURATION FOCUS",
       "dossier.focusValue": "스팀 · 인디 · 메커니즘 심층 분석",
@@ -167,6 +168,7 @@
         "\"Sharp eyes for mechanics and true fun. Deep-dive Steam & Indie game curation for Korean gamers.\"",
       "hero.ctaPrimary": "Subscribe on YouTube",
       "hero.ctaSecondary": "Business Inquiry",
+      "hero.channelsLabel": "CHANNELS",
 
       "dossier.focusLabel": "CURATION FOCUS",
       "dossier.focusValue": "Steam · Indie · Deep Mechanics Analysis",
