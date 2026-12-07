@@ -1,9 +1,16 @@
 {
   "auto": {
-    "viewCount": 327239,
-    "videoCount": 198,
-    "updatedAt": "2026-12-07T09:46:01+09:00",
+    "viewCount": 332183,
+    "videoCount": 200,
+    "updatedAt": "2026-12-08T06:03:51+09:00",
     "latestVideos": [
+      {
+        "id": "0IymXbxM8Dc",
+        "title": "3개월 전 찜해둔 그 게임, 신캐 '스텔라' 선발 체험 코드 받았습니다｜SlashZero 플레이테스트",
+        "thumbnail": "https://i.ytimg.com/vi/0IymXbxM8Dc/maxresdefault.jpg",
+        "publishedAt": "2026-12-07T19:46:57Z",
+        "url": "https://www.youtube.com/watch?v=0IymXbxM8Dc"
+      },
       {
         "id": "dQGCDaHgDLc",
         "title": "혼자 8시간 삽질하다 친구랑 켜니 갓겜 [래틀크루]",
@@ -17,13 +24,6 @@
         "thumbnail": "https://i.ytimg.com/vi/3_N8OpoYBmA/maxresdefault.jpg",
         "publishedAt": "2026-12-05T02:30:13Z",
         "url": "https://www.youtube.com/watch?v=3_N8OpoYBmA"
-      },
-      {
-        "id": "m0emWaTc1Gg",
-        "title": "모듈 갈아끼우는 스팀 신작 액션 로그라이트! ㅣ 래틀크루 (Rattlecrew)",
-        "thumbnail": "https://i.ytimg.com/vi/m0emWaTc1Gg/maxresdefault.jpg",
-        "publishedAt": "2026-12-04T20:29:47Z",
-        "url": "https://www.youtube.com/watch?v=m0emWaTc1Gg"
       }
     ]
   },
