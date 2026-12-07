@@ -1,5 +1,6 @@
 {
   "channelId": "UCflosI-CJYSD8Gp4qM9lW_Q",
   "showSubscribers": false,
-  "businessEmail": "dalvit.biz@gmail.com"
+  "businessEmail": "dalvit.biz@gmail.com",
+  "counterEndpoint": "https://dalvit-site-counter.sunkyu-yun.workers.dev/hit"
 }

@@ -7,6 +7,7 @@
     channelId: "UCflosI-CJYSD8Gp4qM9lW_Q",
     showSubscribers: false,
     businessEmail: "dalvit.biz@gmail.com",
+    counterEndpoint: "https://dalvit-site-counter.sunkyu-yun.workers.dev/hit",
   };
 
   const FALLBACK_METRICS = {
@@ -307,6 +308,53 @@
       return await response.json();
     } catch (_err) {
       return fallback;
+    }
+  }
+
+  function siteCounterEnabled() {
+    return location.protocol !== "file:"
+      && location.hostname !== "localhost"
+      && location.hostname !== "127.0.0.1"
+      && location.origin === "https://geumryonglab.github.io"
+      && Boolean(state.config.counterEndpoint);
+  }
+
+  async function sendCounterHit(type) {
+    if (!siteCounterEnabled()) return false;
+    try {
+      const response = await fetch(state.config.counterEndpoint, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=UTF-8" },
+        body: JSON.stringify({ type, lang: state.lang }),
+        keepalive: true,
+        credentials: "omit",
+        referrerPolicy: "no-referrer",
+      });
+      return response.ok;
+    } catch (_err) {
+      return false;
+    }
+  }
+
+  async function trackSiteVisit() {
+    if (!siteCounterEnabled()) return;
+    const key = "dalvit_visit_day";
+    const day = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+    let reserved = false;
+    try {
+      if (window.localStorage.getItem(key) === day) return;
+      window.localStorage.setItem(key, day);
+      reserved = true;
+    } catch (_err) {
+      // Some browsers deny storage access.
+    }
+
+    if (!await sendCounterHit("visit") && reserved) {
+      try {
+        if (window.localStorage.getItem(key) === day) window.localStorage.removeItem(key);
+      } catch (_err) {
+        // Tracking must never interrupt the page.
+      }
     }
   }
 
@@ -728,6 +776,7 @@
       const email = state.config.businessEmail || FALLBACK_CONFIG.businessEmail;
       try {
         await copyText(email);
+        void sendCounterHit("email_copy");
         btn.classList.add("is-copied");
         label.textContent = t("business.copied");
         showToast(`${t("toast.copied")}${email}`);
@@ -765,6 +814,7 @@
         if (!leftWindow && document.hasFocus()) {
           try {
             await copyText(email);
+            void sendCounterHit("email_copy");
             showToast(`${t("toast.mailtoFallback")}${email}`);
           } catch (_err) {
             showToast(t("toast.copyFailed"));
@@ -841,6 +891,7 @@
     applyStaticTranslations();
     renderMetrics();
     renderDispatches();
+    void trackSiteVisit();
   }
 
   if (document.readyState === "loading") {
