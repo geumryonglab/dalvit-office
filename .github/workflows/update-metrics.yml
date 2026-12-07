@@ -2,10 +2,10 @@ name: Update YouTube Channel Metrics
 
 on:
   schedule:
-    # Twice daily at off-peak minutes to avoid GitHub Actions :00 UTC congestion
-    # 08:43 KST (23:43 UTC) & 18:17 KST (09:17 UTC)
-    - cron: '43 23 * * *'
-    - cron: '17 9 * * *'
+    # Twice daily right before 08:00 & 17:00 KST (off-peak :53 slots to avoid :00 UTC congestion)
+    # 07:53 KST (22:53 UTC) & 16:53 KST (07:53 UTC)
+    - cron: '53 22 * * *'
+    - cron: '53 7 * * *'
   workflow_dispatch:
 
 permissions:

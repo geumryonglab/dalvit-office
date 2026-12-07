@@ -56,7 +56,7 @@
   const I18N = {
     ko: {
       metaTitle: "달빛용병사무소 | Dalvit Mercenary Office — 공식 허브 & 미디어 킷",
-      metaDesc: "스팀·인디 게임 큐레이션 채널 달빛용병사무소(Dalvit Mercenary Office) 공식 허브 및 비즈니스 미디어 킷.",
+      metaDesc: "종합 게임 크리에이터 & 스트리머 달빛용병사무소(Dalvit Mercenary Office) 공식 허브 및 비즈니스 미디어 킷.",
       "nav.metrics": "채널 지표",
       "nav.direction": "방향성",
       "nav.dispatches": "최신 영상",
@@ -71,7 +71,7 @@
       "hero.channelsLabel": "공식 채널",
 
       "dossier.focusLabel": "CURATION FOCUS",
-      "dossier.focusValue": "스팀 · 인디 · 메커니즘 심층 분석",
+      "dossier.focusValue": "PC·스팀·인디 종합 게임 큐레이션 & 리뷰",
       "dossier.cadenceLabel": "CONTENT PIPELINE",
       "dossier.cadenceValue": "주 3~4회 롱폼 + 쇼츠·릴스 멀티유즈",
       "dossier.liveLabel": "LIVE ECOSYSTEM",
@@ -121,13 +121,13 @@
 
       "business.title": "비즈니스 & 협업 안내",
       "business.desc":
-        "국내외 인디 게임 개발사·퍼블리셔를 위한 맞춤형 협업 패키지입니다. 세부 범위와 일정은 메일로 유연하게 협의합니다.",
+        "국내외 게임 개발사·퍼블리셔를 위한 맞춤형 협업 패키지입니다. 세부 범위와 일정은 메일로 유연하게 협의합니다.",
       "business.pkg1Badge": "LONG-FORM",
       "business.pkg1Sub": "단독 집중 리뷰 롱폼",
       "business.pkg1Desc":
-        "핵심 게임플레이 루프와 메커니즘의 강점을 깊이 있게 분석해 한국 스팀 게이머에게 명확한 구매 동기를 전달합니다.",
+        "핵심 게임플레이 루프와 메커니즘의 강점을 깊이 있게 분석해 한국 게이머에게 명확한 플레이 동기를 전달합니다.",
       "business.pkg1Item1": "게임 본연의 재미·시스템 중심 심층 구성",
-      "business.pkg1Item2": "스팀 상점 페이지 및 찜하기(Wishlist) 링크 고정",
+      "business.pkg1Item2": "공식 스토어(Steam 등) 및 찜하기(Wishlist) 링크 고정",
       "business.pkg1Item3": "한국어 시청자 맞춤 패키징(제목·썸네일)",
       "business.pkg2Badge": "LIVE STREAM",
       "business.pkg2Sub": "유튜브 & SOOP 실시간 플레이",
@@ -144,7 +144,7 @@
       "business.pkg3Item2": "인스타그램 릴스(@dalvit.office) 동시 배포",
       "business.pkg3Item3": "개발사 공식 계정 태그 및 본편 유입 브리지",
       "business.contactNote":
-        "스팀 키(Steam Key), 데모 빌드, 프리뷰 엠바고, 스폰서십 및 브랜디드 협업 문의를 환영합니다. (한국어 / English 대응)",
+        "게임 키(Steam 등), 데모 빌드, 프리뷰 엠바고, 스폰서십 및 브랜디드 협업 문의를 환영합니다. (한국어 / English 대응)",
       "business.copyEmail": "이메일 복사",
       "business.copied": "복사 완료 ✓",
       "business.gmailCompose": "Gmail 작성 ↗",
@@ -155,8 +155,8 @@
       "toast.copyFailed": "복사에 실패했습니다. 직접 선택해 복사해 주세요.",
     },
     en: {
-      metaTitle: "Dalvit Mercenary Office — Official Steam & Indie Curation Media Kit",
-      metaDesc: "Sharp eyes for mechanics and true fun. Deep-dive Steam & Indie game curation hub and B2B media kit for Korean gamers.",
+      metaTitle: "Dalvit Mercenary Office — Gaming Creator & Streamer (KR) Media Kit",
+      metaDesc: "Gaming Creator & Streamer (KR). Sharp eyes for mechanics and true fun — deep-dive game curation hub and B2B media kit.",
       "nav.metrics": "Metrics",
       "nav.direction": "Direction",
       "nav.dispatches": "Dispatches",
@@ -165,13 +165,13 @@
       "hero.hostTag": "HOST // GEUMDANJANG · GUILD MASTER",
       "hero.title": "Dalvit Mercenary Office",
       "hero.subtitle":
-        "\"Sharp eyes for mechanics and true fun. Deep-dive Steam & Indie game curation for Korean gamers.\"",
+        "\"Sharp eyes for mechanics and true fun. Deep-dive game curation & live showcase for Korean gamers.\"",
       "hero.ctaPrimary": "Subscribe on YouTube",
       "hero.ctaSecondary": "Business Inquiry",
       "hero.channelsLabel": "CHANNELS",
 
       "dossier.focusLabel": "CURATION FOCUS",
-      "dossier.focusValue": "Steam · Indie · Deep Mechanics Analysis",
+      "dossier.focusValue": "PC · Steam · Indie & All-Genre Deep Reviews",
       "dossier.cadenceLabel": "CONTENT PIPELINE",
       "dossier.cadenceValue": "3–4x Weekly Long-Form + Shorts & Reels",
       "dossier.liveLabel": "LIVE ECOSYSTEM",
@@ -194,7 +194,7 @@
 
       "direction.title": "Curation Direction",
       "direction.desc":
-        "A structured curation engine designed to spotlight standout game mechanics and maximize discovery across Korean Steam players.",
+        "A structured curation engine designed to spotlight standout game mechanics and maximize discovery across Korean gamers.",
       "direction.card1Title": "Beyond the Obvious",
       "direction.card1Body":
         "Bi-weekly curated specials uncovering distinctive mechanics and hidden indie gems beyond mainstream charts.",
@@ -221,13 +221,13 @@
 
       "business.title": "Business & Collaboration",
       "business.desc":
-        "Tailored collaboration packages for Korean and global Steam & indie developers and publishers. Scope and schedule arranged via email.",
+        "Tailored collaboration packages for Korean and global game developers and publishers. Scope and schedule arranged via email.",
       "business.pkg1Badge": "LONG-FORM",
       "business.pkg1Sub": "Standalone Deep-Dive Long-Form Video",
       "business.pkg1Desc":
-        "Focused analysis of core gameplay loops and mechanics that gives Korean Steam players a clear reason to wishlist and play.",
+        "Focused analysis of core gameplay loops and mechanics that gives Korean gamers a clear reason to wishlist and play.",
       "business.pkg1Item1": "Mechanics-first editorial breakdown & honest framing",
-      "business.pkg1Item2": "Pinned Steam store & wishlist call-to-action links",
+      "business.pkg1Item2": "Pinned official store (Steam, etc.) & wishlist CTA links",
       "business.pkg1Item3": "Localized Korean title & thumbnail packaging",
       "business.pkg2Badge": "LIVE STREAM",
       "business.pkg2Sub": "Real-Time Gameplay on YouTube & SOOP",
@@ -244,7 +244,7 @@
       "business.pkg3Item2": "Cross-posted to Instagram Reels (@dalvit.office)",
       "business.pkg3Item3": "Official studio tagging & funnel back to long-form",
       "business.contactNote":
-        "Steam keys, demo builds, preview embargoes, sponsorships, and custom campaigns welcome. Inquiries accepted in English or Korean.",
+        "Review keys (Steam & more), demo builds, preview embargoes, sponsorships, and custom campaigns welcome. Inquiries accepted in English or Korean.",
       "business.copyEmail": "Copy Email",
       "business.copied": "Copied ✓",
       "business.gmailCompose": "Open in Gmail ↗",
