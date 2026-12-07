@@ -2,8 +2,10 @@ name: Update YouTube Channel Metrics
 
 on:
   schedule:
-    # Twice daily at 09:00 & 18:00 KST (00:00 & 09:00 UTC)
-    - cron: '0 0,9 * * *'
+    # Twice daily at off-peak minutes to avoid GitHub Actions :00 UTC congestion
+    # 08:43 KST (23:43 UTC) & 18:17 KST (09:17 UTC)
+    - cron: '43 23 * * *'
+    - cron: '17 9 * * *'
   workflow_dispatch:
 
 permissions:
@@ -46,5 +48,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/metrics.json
-          git commit -m "chore(metrics): update YouTube channel metrics [skip ci]"
+          git commit -m "chore(metrics): update YouTube channel metrics"
           git push
