@@ -1,9 +1,17 @@
 {
   "auto": {
-    "viewCount": 332183,
-    "videoCount": 201,
-    "updatedAt": "2026-12-08T11:49:33+09:00",
+    "viewCount": 334305,
+    "videoCount": 202,
+    "updatedAt": "2026-12-08T16:47:26+09:00",
     "latestVideos": [
+      {
+        "id": "fE9uJx2eHmQ",
+        "title": "이게 왜 스팀 96% 압긍이지? 미로 깎다 밤새웠습니다.. [엠버워드]",
+        "thumbnail": "https://i.ytimg.com/vi/fE9uJx2eHmQ/maxresdefault.jpg",
+        "publishedAt": "2026-12-08T04:30:32Z",
+        "url": "https://www.youtube.com/watch?v=fE9uJx2eHmQ",
+        "category": "review"
+      },
       {
         "id": "dQGCDaHgDLc",
         "title": "혼자 8시간 삽질하다 친구랑 켜니 갓겜 [래틀크루]",
@@ -19,17 +27,17 @@
         "publishedAt": "2026-12-05T02:30:13Z",
         "url": "https://www.youtube.com/watch?v=3_N8OpoYBmA",
         "category": "top10"
-      },
-      {
-        "id": "IkGiacV_ISg",
-        "title": "맨날 똑같은 게임 지겹죠? 룰부터 갈아엎은 스팀 게임 TOP 10",
-        "thumbnail": "https://i.ytimg.com/vi/IkGiacV_ISg/maxresdefault.jpg",
-        "publishedAt": "2026-12-03T04:30:14Z",
-        "url": "https://www.youtube.com/watch?v=IkGiacV_ISg",
-        "category": "top10"
       }
     ],
     "latestReviews": [
+      {
+        "id": "fE9uJx2eHmQ",
+        "title": "이게 왜 스팀 96% 압긍이지? 미로 깎다 밤새웠습니다.. [엠버워드]",
+        "thumbnail": "https://i.ytimg.com/vi/fE9uJx2eHmQ/maxresdefault.jpg",
+        "publishedAt": "2026-12-08T04:30:32Z",
+        "url": "https://www.youtube.com/watch?v=fE9uJx2eHmQ",
+        "category": "review"
+      },
       {
         "id": "dQGCDaHgDLc",
         "title": "혼자 8시간 삽질하다 친구랑 켜니 갓겜 [래틀크루]",
@@ -44,14 +52,6 @@
         "thumbnail": "https://i.ytimg.com/vi/PeKwcNlDVkM/maxresdefault.jpg",
         "publishedAt": "2026-12-01T04:49:14Z",
         "url": "https://www.youtube.com/watch?v=PeKwcNlDVkM",
-        "category": "review"
-      },
-      {
-        "id": "VAzuasDSimc",
-        "title": "단순 뱀서인 줄 알았죠? 인벤 깎는 8천원 신작 [보이드 리버]",
-        "thumbnail": "https://i.ytimg.com/vi/VAzuasDSimc/maxresdefault.jpg",
-        "publishedAt": "2026-11-29T08:30:11Z",
-        "url": "https://www.youtube.com/watch?v=VAzuasDSimc",
         "category": "review"
       }
     ],
