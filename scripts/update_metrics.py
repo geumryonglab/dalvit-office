@@ -131,17 +131,25 @@ def is_top10_curation(video_item: dict[str, Any]) -> bool:
     description = str(snippet.get("description") or "")
     tags = snippet.get("tags") or []
 
+    # 1. Strongest multi-game signal: 3+ distinct Steam store app links in description.
+    distinct_steam_apps = len(set(re.findall(r"store\.steampowered\.com/app/(\d+)", description)))
+    if distinct_steam_apps >= 3:
+        return True
+
+    # 2. Explicit multi-game / TOP 10 curation title keywords.
     if TOP10_TITLE_RE.search(title):
         return True
 
+    # 3. Explicit TOP 10 tags only (exclude generic channel SEO tags like '스팀 게임 추천'
+    #    which also appear on single-game dedicated reviews such as '[게임명]').
+    is_single_game_bracket_title = bool(re.search(r"\[[^\[\]]{2,35}\]\s*$", title.strip()))
     tag_text = " ".join(str(tag) for tag in tags)
-    if re.search(r"(?i)(?:top\s*10|탑\s*10|스팀\s*게임\s*추천|신작\s*총정리)", tag_text):
+    if not is_single_game_bracket_title and re.search(r"(?i)(?:top\s*10|탑\s*10|탑텐|신작\s*총정리)", tag_text):
         return True
 
-    # Multi-game TOP 10 curations typically contain 8+ timestamped game chapters and multiple Steam store links.
+    # 4. Fallback: heavy chaptered multi-game showcase with multiple Steam links.
     chapter_count = len(CHAPTER_LINE_RE.findall(description))
-    steam_links = len(re.findall(r"store\.steampowered\.com/app/\d+", description))
-    if steam_links >= 5 or (chapter_count >= 8 and steam_links >= 3):
+    if chapter_count >= 10 and distinct_steam_apps >= 2:
         return True
 
     return False
