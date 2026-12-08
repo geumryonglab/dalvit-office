@@ -1,10 +1,19 @@
 #!/usr/bin/env python3
 """Sync YouTube channel metrics into data/metrics.json.
 
-Fetches cumulative channel statistics and the latest 3 long-form uploads
+Fetches cumulative channel statistics and the latest long-form uploads
 (excluding YouTube Shorts and upcoming/live broadcasts) via YouTube Data API v3
-using only the Python 3 standard library. Strictly updates the `auto` section
-while preserving the `manual` section untouched.
+using only the Python 3 standard library.
+
+Separates long-form videos into:
+  - latestReviews (up to 3)
+  - latestTop10 (up to 3)
+  - latestVideos (latest 3 overall, preserved for backward compatibility)
+
+If `data/config.json` specifies `playlists.reviews` / `playlists.top10`,
+each category is fetched directly from its dedicated YouTube playlist.
+Otherwise, videos are classified automatically from the channel uploads feed
+using title, tags, and description curation/TOP10 signals.
 """
 
 from __future__ import annotations
@@ -28,13 +37,18 @@ METRICS_PATH = ROOT_DIR / "data" / "metrics.json"
 
 TARGET_VIDEO_COUNT = 3
 SHORTS_MAX_SECONDS = 180  # YouTube Shorts can be up to 3 minutes (180s)
-MAX_PLAYLIST_PAGES = 3
+MAX_PLAYLIST_PAGES = 6
 PLAYLIST_PAGE_SIZE = 25
 
 ISO_DURATION_RE = re.compile(
     r"^P(?:(?P<days>\d+)D)?(?:T(?:(?P<hours>\d+)H)?(?:(?P<minutes>\d+)M)?(?:(?P<seconds>\d+)S)?)?$"
 )
 SHORTS_TAG_RE = re.compile(r"(?i)(?:^|\s)#(?:shorts|쇼츠)(?:\b|$)")
+LIVE_VOD_TITLE_RE = re.compile(r"(?i)(?:\[\s*live\s*\]|\b실시간\b|생방송|다시보기|풀영상)")
+TOP10_TITLE_RE = re.compile(
+    r"(?i)(?:top\s*\d+|탑\s*\d+|총정리|모음|큐레이션|라인업|추천\s*\d+|\d+\s*선|best\s*\d+|hidden\s+gems|스팀\s*신작.*정리)"
+)
+CHAPTER_LINE_RE = re.compile(r"(?m)^\s*\d{1,2}:\d{2}\s+")
 
 DEFAULT_MANUAL = {
     "watchTimeHours": "1,800h+",
@@ -55,7 +69,7 @@ def api_get(endpoint: str, params: dict[str, Any]) -> dict[str, Any]:
         url,
         headers={
             "Accept": "application/json",
-            "User-Agent": "dalvit-office-metrics-bot/1.0",
+            "User-Agent": "dalvit-office-metrics-bot/2.0",
         },
     )
     try:
@@ -84,9 +98,14 @@ def parse_iso8601_duration(duration: str) -> int:
 
 
 def is_longform_video(video_item: dict[str, Any], *, min_seconds: int = SHORTS_MAX_SECONDS) -> bool:
-    """Return True if the video is a published long-form upload (not a Short or live/upcoming)."""
+    """Return True if the video is a published long-form upload (excluding Shorts and all live/VOD streams)."""
     snippet = video_item.get("snippet") or {}
     content_details = video_item.get("contentDetails") or {}
+
+    # Reject active, upcoming, AND completed live stream VODs.
+    # YouTube sets liveBroadcastContent='none' after a stream ends, but keeps liveStreamingDetails.
+    if video_item.get("liveStreamingDetails"):
+        return False
 
     live_state = str(snippet.get("liveBroadcastContent") or "none").lower()
     if live_state != "none":
@@ -95,12 +114,37 @@ def is_longform_video(video_item: dict[str, Any], *, min_seconds: int = SHORTS_M
     title = str(snippet.get("title") or "")
     if SHORTS_TAG_RE.search(title) or "#shorts" in title.lower() or "#쇼츠" in title:
         return False
+    if LIVE_VOD_TITLE_RE.search(title):
+        return False
 
     duration_sec = parse_iso8601_duration(str(content_details.get("duration") or ""))
     if duration_sec <= min_seconds:
         return False
 
     return True
+
+
+def is_top10_curation(video_item: dict[str, Any]) -> bool:
+    """Classify whether a long-form video is a TOP 10 / multi-game curation."""
+    snippet = video_item.get("snippet") or {}
+    title = str(snippet.get("title") or "")
+    description = str(snippet.get("description") or "")
+    tags = snippet.get("tags") or []
+
+    if TOP10_TITLE_RE.search(title):
+        return True
+
+    tag_text = " ".join(str(tag) for tag in tags)
+    if re.search(r"(?i)(?:top\s*10|탑\s*10|스팀\s*게임\s*추천|신작\s*총정리)", tag_text):
+        return True
+
+    # Multi-game TOP 10 curations typically contain 8+ timestamped game chapters and multiple Steam store links.
+    chapter_count = len(CHAPTER_LINE_RE.findall(description))
+    steam_links = len(re.findall(r"store\.steampowered\.com/app/\d+", description))
+    if steam_links >= 5 or (chapter_count >= 8 and steam_links >= 3):
+        return True
+
+    return False
 
 
 def pick_thumbnail(thumbnails: dict[str, Any], video_id: str) -> str:
@@ -111,7 +155,7 @@ def pick_thumbnail(thumbnails: dict[str, Any], video_id: str) -> str:
     return f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"
 
 
-def to_video_record(video_item: dict[str, Any]) -> dict[str, str]:
+def to_video_record(video_item: dict[str, Any], category: str) -> dict[str, str]:
     video_id = str(video_item.get("id") or "")
     snippet = video_item.get("snippet") or {}
     return {
@@ -120,12 +164,89 @@ def to_video_record(video_item: dict[str, Any]) -> dict[str, str]:
         "thumbnail": pick_thumbnail(snippet.get("thumbnails") or {}, video_id),
         "publishedAt": str(snippet.get("publishedAt") or ""),
         "url": f"https://www.youtube.com/watch?v={video_id}",
+        "category": category,
     }
 
 
-def fetch_latest_longform_videos(uploads_playlist_id: str, api_key: str) -> list[dict[str, str]]:
-    """Fetch the 3 most recent long-form uploads from the channel uploads playlist."""
-    longform_videos: list[dict[str, str]] = []
+def fetch_playlist_longform(
+    playlist_id: str,
+    api_key: str,
+    *,
+    limit: int = TARGET_VIDEO_COUNT,
+    category: str = "review",
+) -> list[dict[str, str]]:
+    """Fetch up to `limit` long-form videos directly from a dedicated playlist."""
+    collected: list[dict[str, str]] = []
+    seen_ids: set[str] = set()
+    page_token: str | None = None
+
+    for _ in range(MAX_PLAYLIST_PAGES):
+        params: dict[str, Any] = {
+            "part": "snippet",
+            "playlistId": playlist_id,
+            "maxResults": PLAYLIST_PAGE_SIZE,
+            "key": api_key,
+        }
+        if page_token:
+            params["pageToken"] = page_token
+
+        playlist_resp = api_get("playlistItems", params)
+        candidate_ids: list[str] = []
+        for item in playlist_resp.get("items") or []:
+            snippet = item.get("snippet") or {}
+            video_id = (snippet.get("resourceId") or {}).get("videoId")
+            if video_id and video_id not in seen_ids:
+                seen_ids.add(str(video_id))
+                candidate_ids.append(str(video_id))
+
+        if candidate_ids:
+            videos_resp = api_get(
+                "videos",
+                {
+                    "part": "snippet,contentDetails,liveStreamingDetails",
+                    "id": ",".join(candidate_ids),
+                    "key": api_key,
+                },
+            )
+            by_id = {str(v.get("id")): v for v in (videos_resp.get("items") or []) if v.get("id")}
+            for vid in candidate_ids:
+                video_item = by_id.get(vid)
+                if video_item and is_longform_video(video_item):
+                    collected.append(to_video_record(video_item, category))
+                    if len(collected) >= limit:
+                        return collected[:limit]
+
+        page_token = playlist_resp.get("nextPageToken")
+        if not page_token:
+            break
+
+    return collected[:limit]
+
+
+def fetch_categorized_longform_videos(
+    uploads_playlist_id: str,
+    api_key: str,
+    *,
+    reviews_playlist_id: str = "",
+    top10_playlist_id: str = "",
+) -> tuple[list[dict[str, str]], list[dict[str, str]], list[dict[str, str]]]:
+    """Fetch latest overall, review, and TOP 10 long-form videos (up to 3 each)."""
+    latest_overall: list[dict[str, str]] = []
+    latest_reviews: list[dict[str, str]] = []
+    latest_top10: list[dict[str, str]] = []
+
+    if reviews_playlist_id:
+        latest_reviews = fetch_playlist_longform(
+            reviews_playlist_id, api_key, limit=TARGET_VIDEO_COUNT, category="review"
+        )
+    if top10_playlist_id:
+        latest_top10 = fetch_playlist_longform(
+            top10_playlist_id, api_key, limit=TARGET_VIDEO_COUNT, category="top10"
+        )
+
+    need_reviews = not reviews_playlist_id
+    need_top10 = not top10_playlist_id
+
     seen_ids: set[str] = set()
     page_token: str | None = None
 
@@ -152,7 +273,7 @@ def fetch_latest_longform_videos(uploads_playlist_id: str, api_key: str) -> list
             videos_resp = api_get(
                 "videos",
                 {
-                    "part": "snippet,contentDetails",
+                    "part": "snippet,contentDetails,liveStreamingDetails",
                     "id": ",".join(candidate_ids),
                     "key": api_key,
                 },
@@ -160,18 +281,30 @@ def fetch_latest_longform_videos(uploads_playlist_id: str, api_key: str) -> list
             by_id = {str(v.get("id")): v for v in (videos_resp.get("items") or []) if v.get("id")}
             for vid in candidate_ids:
                 video_item = by_id.get(vid)
-                if not video_item:
+                if not video_item or not is_longform_video(video_item):
                     continue
-                if is_longform_video(video_item):
-                    longform_videos.append(to_video_record(video_item))
-                    if len(longform_videos) >= TARGET_VIDEO_COUNT:
-                        return longform_videos[:TARGET_VIDEO_COUNT]
+
+                category = "top10" if is_top10_curation(video_item) else "review"
+                record = to_video_record(video_item, category)
+
+                if len(latest_overall) < TARGET_VIDEO_COUNT:
+                    latest_overall.append(record)
+                if need_top10 and category == "top10" and len(latest_top10) < TARGET_VIDEO_COUNT:
+                    latest_top10.append(record)
+                if need_reviews and category == "review" and len(latest_reviews) < TARGET_VIDEO_COUNT:
+                    latest_reviews.append(record)
+
+                done_overall = len(latest_overall) >= TARGET_VIDEO_COUNT
+                done_reviews = (not need_reviews) or len(latest_reviews) >= TARGET_VIDEO_COUNT
+                done_top10 = (not need_top10) or len(latest_top10) >= TARGET_VIDEO_COUNT
+                if done_overall and done_reviews and done_top10:
+                    return latest_overall, latest_reviews, latest_top10
 
         page_token = playlist_resp.get("nextPageToken")
         if not page_token:
             break
 
-    return longform_videos[:TARGET_VIDEO_COUNT]
+    return latest_overall, latest_reviews, latest_top10
 
 
 def fetch_auto_metrics(
@@ -179,6 +312,7 @@ def fetch_auto_metrics(
     api_key: str,
     *,
     show_subscribers: bool = False,
+    playlists: dict[str, str] | None = None,
     now: datetime | None = None,
 ) -> dict[str, Any]:
     channel_resp = api_get(
@@ -204,7 +338,13 @@ def fetch_auto_metrics(
     if not uploads_playlist_id:
         raise RuntimeError(f"Missing uploads playlist ID for channelId={channel_id}")
 
-    latest_videos = fetch_latest_longform_videos(uploads_playlist_id, api_key)
+    pl = playlists or {}
+    latest_videos, latest_reviews, latest_top10 = fetch_categorized_longform_videos(
+        uploads_playlist_id,
+        api_key,
+        reviews_playlist_id=str(pl.get("reviews") or "").strip(),
+        top10_playlist_id=str(pl.get("top10") or "").strip(),
+    )
     timestamp = (now or datetime.now(KST)).astimezone(KST).strftime("%Y-%m-%dT%H:%M:%S+09:00")
 
     auto_payload: dict[str, Any] = {
@@ -212,6 +352,8 @@ def fetch_auto_metrics(
         "videoCount": int(stats.get("videoCount", 0)),
         "updatedAt": timestamp,
         "latestVideos": latest_videos,
+        "latestReviews": latest_reviews,
+        "latestTop10": latest_top10,
     }
 
     if show_subscribers and not stats.get("hiddenSubscriberCount", False) and "subscriberCount" in stats:
@@ -235,6 +377,7 @@ def sync_metrics(
         raise RuntimeError(f"channelId is missing in {config_path}")
 
     show_subscribers = bool(config.get("showSubscribers", False))
+    playlists = config.get("playlists") if isinstance(config.get("playlists"), dict) else {}
 
     existing_metrics: dict[str, Any] = {}
     if metrics_path.exists():
@@ -249,6 +392,7 @@ def sync_metrics(
         channel_id=channel_id,
         api_key=resolved_key,
         show_subscribers=show_subscribers,
+        playlists=playlists,
     )
 
     updated_payload = {
@@ -277,7 +421,8 @@ def main() -> int:
     print(
         f"[OK] Updated data/metrics.json "
         f"(views={auto['viewCount']}, videos={auto['videoCount']}, "
-        f"latest_longform={len(auto['latestVideos'])}, updatedAt={auto['updatedAt']})"
+        f"reviews={len(auto['latestReviews'])}, top10={len(auto['latestTop10'])}, "
+        f"updatedAt={auto['updatedAt']})"
     )
     return 0
 
