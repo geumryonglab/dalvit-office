@@ -97,7 +97,7 @@
         "롱폼 리뷰와 테마 큐레이션을 중심에 두고, 라이브와 숏폼까지 하나의 흐름으로 연결합니다.",
       "formats.item1Title": "단독 집중 리뷰",
       "formats.item1Desc":
-        "트레일러만 훑고 끝내지 않습니다. 핵심 플레이 루프와 메커니즘, 손맛과 호불호까지 직접 부딪혀 보고 한국 게이머가 찜할지 말지 결정할 기준을 정리합니다.",
+        "핵심 플레이 루프와 메커니즘, 손맛과 호불호까지 직접 부딪혀 보고 한국 게이머가 찜할지 말지 결정할 기준을 정리합니다.",
       "formats.item1Meta": "Long-Form · Mechanics · Honest Verdict",
       "formats.item2Title": "뻔한 압긍을 뺀 큐레이션",
       "formats.item2Desc":
@@ -111,10 +111,10 @@
       "standards.title": "추천에는 기준이,\n협업에는 원칙이 있습니다.",
       "standards.desc":
         "시청자가 채널을 믿고 게임을 고를 수 있어야, 함께하는 개발사와 퍼블리셔에게도 진짜 성과가 돌아간다고 믿습니다.",
-      "standards.s1Title": "직접 플레이 검증",
+      "standards.s1Title": "직접 검증 · 선별 기준",
       "standards.s1Body":
-        "보도자료 대독이나 트레일러 짜깁기를 지양합니다. 실제 플레이에서 체감한 재미와 시스템의 강점을 중심으로 이야기합니다.",
-      "standards.s1Note": "핵심 루프 · 조작감 · 실제 플레이 기반",
+        "보도자료 대독이나 억지 과장을 지양합니다. 단독 리뷰와 라이브는 직접 플레이로 검증하고, 큐레이션은 메커니즘과 재미가 뚜렷한 작품만 엄선해 소개합니다.",
+      "standards.s1Note": "단독 리뷰 직접 플레이 · 큐레이션 엄선 기준",
       "standards.s2Title": "투명한 고지 원칙",
       "standards.s2Body":
         "무상 게임 키(Steam Key), 프리뷰 빌드, 유료 스폰서십 여부를 영상과 설명란에 명확하게 구분해 고지합니다.",
@@ -264,7 +264,7 @@
       "dispatches.watch": "Watch on YouTube",
       "dispatches.empty": "No videos synced in this category yet. Visit YouTube for all uploads.",
       "dispatches.subPitch":
-        "3–4 weekly videos covering standout Steam releases and hidden indie gems, always hands-on.",
+        "3–4 weekly videos covering standout PC & indie releases, deep-dive reviews, and curated TOP 10s.",
       "dispatches.subCta": "Never miss an upload",
 
       "formats.title": "More than release lists —\nreal reasons to play.",
@@ -272,7 +272,7 @@
         "Long-form reviews and themed curations at the core, extended through live sessions and vertical highlights.",
       "formats.item1Title": "Dedicated Deep-Dive",
       "formats.item1Desc":
-        "No trailer skimming. We break down core gameplay loops, feel, and trade-offs so Korean gamers know whether a title belongs on their wishlist.",
+        "Hands-on breakdowns of core gameplay loops, feel, and trade-offs so Korean gamers know whether a title belongs on their wishlist.",
       "formats.item1Meta": "Long-Form · Mechanics · Honest Verdict",
       "formats.item2Title": "Beyond the Obvious",
       "formats.item2Desc":
@@ -286,10 +286,10 @@
       "standards.title": "Clear standards for viewers.\nReliable craft for studios.",
       "standards.desc":
         "Audience trust is what makes creator partnerships convert. Every video follows three non-negotiable rules.",
-      "standards.s1Title": "Hands-On First",
+      "standards.s1Title": "Verification & Curation",
       "standards.s1Body":
-        "No PR-script reads or trailer re-edits. Coverage is grounded in firsthand gameplay and real mechanical strengths.",
-      "standards.s1Note": "Core loop · Feel · Real playtime",
+        "No PR-script reads or empty hype. Dedicated reviews and live sessions are verified through hands-on play, while curations spotlight only titles with distinct mechanics and appeal.",
+      "standards.s1Note": "Hands-on reviews · Selective curation",
       "standards.s2Title": "Clear Disclosure",
       "standards.s2Body":
         "Review keys, preview builds, and paid sponsorships are transparently disclosed in both video and description.",
