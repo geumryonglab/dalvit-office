@@ -1,9 +1,17 @@
 {
   "auto": {
-    "viewCount": 337410,
-    "videoCount": 203,
-    "updatedAt": "2026-12-09T04:49:30+09:00",
+    "viewCount": 340260,
+    "videoCount": 205,
+    "updatedAt": "2026-12-09T16:13:33+09:00",
     "latestVideos": [
+      {
+        "id": "vwneG6VflTU",
+        "title": "예뻐서 골랐다가 보스전 피눈물 흘린 신캐 후기 | 슬래시제로(SlashZero) 스텔라",
+        "thumbnail": "https://i.ytimg.com/vi/vwneG6VflTU/maxresdefault.jpg",
+        "publishedAt": "2026-12-09T04:30:01Z",
+        "url": "https://www.youtube.com/watch?v=vwneG6VflTU",
+        "category": "review"
+      },
       {
         "id": "fE9uJx2eHmQ",
         "title": "이게 왜 스팀 96% 압긍이지? 미로 깎다 밤새웠습니다.. [엠버워드]",
@@ -19,18 +27,18 @@
         "publishedAt": "2026-12-06T08:00:02Z",
         "url": "https://www.youtube.com/watch?v=dQGCDaHgDLc",
         "category": "review"
-      },
-      {
-        "id": "3_N8OpoYBmA",
-        "title": "할 게임 없다더니 대반전?! 조용히 반응 터진 정식 출시 신작 총정리",
-        "thumbnail": "https://i.ytimg.com/vi/3_N8OpoYBmA/maxresdefault.jpg",
-        "publishedAt": "2026-12-05T02:30:13Z",
-        "url": "https://www.youtube.com/watch?v=3_N8OpoYBmA",
-        "category": "top10"
       }
     ],
     "latestReviews": [
       {
+        "id": "vwneG6VflTU",
+        "title": "예뻐서 골랐다가 보스전 피눈물 흘린 신캐 후기 | 슬래시제로(SlashZero) 스텔라",
+        "thumbnail": "https://i.ytimg.com/vi/vwneG6VflTU/maxresdefault.jpg",
+        "publishedAt": "2026-12-09T04:30:01Z",
+        "url": "https://www.youtube.com/watch?v=vwneG6VflTU",
+        "category": "review"
+      },
+      {
         "id": "fE9uJx2eHmQ",
         "title": "이게 왜 스팀 96% 압긍이지? 미로 깎다 밤새웠습니다.. [엠버워드]",
         "thumbnail": "https://i.ytimg.com/vi/fE9uJx2eHmQ/maxresdefault.jpg",
@@ -44,14 +52,6 @@
         "thumbnail": "https://i.ytimg.com/vi/dQGCDaHgDLc/maxresdefault.jpg",
         "publishedAt": "2026-12-06T08:00:02Z",
         "url": "https://www.youtube.com/watch?v=dQGCDaHgDLc",
-        "category": "review"
-      },
-      {
-        "id": "PeKwcNlDVkM",
-        "title": "4장까진 쾌감 폭발, 5장서 꺾인 이유 [차사: 황혼의 인도자]",
-        "thumbnail": "https://i.ytimg.com/vi/PeKwcNlDVkM/maxresdefault.jpg",
-        "publishedAt": "2026-12-01T04:49:14Z",
-        "url": "https://www.youtube.com/watch?v=PeKwcNlDVkM",
         "category": "review"
       }
     ],
