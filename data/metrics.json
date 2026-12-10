@@ -1,9 +1,17 @@
 {
   "auto": {
-    "viewCount": 341763,
-    "videoCount": 206,
-    "updatedAt": "2026-12-10T07:48:39+09:00",
+    "viewCount": 346668,
+    "videoCount": 209,
+    "updatedAt": "2026-12-10T19:52:47+09:00",
     "latestVideos": [
+      {
+        "id": "cDp1peNuOJI",
+        "title": "압긍 96% 믿고 샀다 2시간 만에 손절? 진짜 밤샘할 스팀 게임 추천",
+        "thumbnail": "https://i.ytimg.com/vi/cDp1peNuOJI/maxresdefault.jpg",
+        "publishedAt": "2026-12-10T04:30:38Z",
+        "url": "https://www.youtube.com/watch?v=cDp1peNuOJI",
+        "category": "top10"
+      },
       {
         "id": "vwneG6VflTU",
         "title": "예뻐서 골랐다가 보스전 피눈물 흘린 신캐 후기 | 슬래시제로(SlashZero) 스텔라",
@@ -18,14 +26,6 @@
         "thumbnail": "https://i.ytimg.com/vi/fE9uJx2eHmQ/maxresdefault.jpg",
         "publishedAt": "2026-12-08T04:30:32Z",
         "url": "https://www.youtube.com/watch?v=fE9uJx2eHmQ",
-        "category": "review"
-      },
-      {
-        "id": "dQGCDaHgDLc",
-        "title": "혼자 8시간 삽질하다 친구랑 켜니 갓겜 [래틀크루]",
-        "thumbnail": "https://i.ytimg.com/vi/dQGCDaHgDLc/maxresdefault.jpg",
-        "publishedAt": "2026-12-06T08:00:02Z",
-        "url": "https://www.youtube.com/watch?v=dQGCDaHgDLc",
         "category": "review"
       }
     ],
@@ -57,6 +57,14 @@
     ],
     "latestTop10": [
       {
+        "id": "cDp1peNuOJI",
+        "title": "압긍 96% 믿고 샀다 2시간 만에 손절? 진짜 밤샘할 스팀 게임 추천",
+        "thumbnail": "https://i.ytimg.com/vi/cDp1peNuOJI/maxresdefault.jpg",
+        "publishedAt": "2026-12-10T04:30:38Z",
+        "url": "https://www.youtube.com/watch?v=cDp1peNuOJI",
+        "category": "top10"
+      },
+      {
         "id": "3_N8OpoYBmA",
         "title": "할 게임 없다더니 대반전?! 조용히 반응 터진 정식 출시 신작 총정리",
         "thumbnail": "https://i.ytimg.com/vi/3_N8OpoYBmA/maxresdefault.jpg",
@@ -70,14 +78,6 @@
         "thumbnail": "https://i.ytimg.com/vi/IkGiacV_ISg/maxresdefault.jpg",
         "publishedAt": "2026-12-03T04:30:14Z",
         "url": "https://www.youtube.com/watch?v=IkGiacV_ISg",
-        "category": "top10"
-      },
-      {
-        "id": "qSiuVxGbEzI",
-        "title": "망했다던 지스타 2026, 막상 가보니 난리 난 게임 TOP 10",
-        "thumbnail": "https://i.ytimg.com/vi/qSiuVxGbEzI/maxresdefault.jpg",
-        "publishedAt": "2026-11-25T20:30:10Z",
-        "url": "https://www.youtube.com/watch?v=qSiuVxGbEzI",
         "category": "top10"
       }
     ]
