@@ -1,9 +1,17 @@
 {
   "auto": {
-    "viewCount": 370458,
-    "videoCount": 211,
-    "updatedAt": "2026-12-13T08:26:09+09:00",
+    "viewCount": 373087,
+    "videoCount": 215,
+    "updatedAt": "2026-12-13T18:49:17+09:00",
     "latestVideos": [
+      {
+        "id": "ySkGeN6t9dE",
+        "title": "국밥 값으로 주말 통째로 지워버리는 스팀 갓겜 모음",
+        "thumbnail": "https://i.ytimg.com/vi/ySkGeN6t9dE/maxresdefault.jpg",
+        "publishedAt": "2026-12-13T04:30:09Z",
+        "url": "https://www.youtube.com/watch?v=ySkGeN6t9dE",
+        "category": "top10"
+      },
       {
         "id": "cDp1peNuOJI",
         "title": "압긍 96% 믿고 샀다 2시간 만에 손절? 진짜 밤샘할 스팀 게임 추천",
@@ -18,14 +26,6 @@
         "thumbnail": "https://i.ytimg.com/vi/vwneG6VflTU/maxresdefault.jpg",
         "publishedAt": "2026-12-09T04:30:01Z",
         "url": "https://www.youtube.com/watch?v=vwneG6VflTU",
-        "category": "review"
-      },
-      {
-        "id": "fE9uJx2eHmQ",
-        "title": "이게 왜 스팀 96% 압긍이지? 미로 깎다 밤새웠습니다.. [엠버워드]",
-        "thumbnail": "https://i.ytimg.com/vi/fE9uJx2eHmQ/maxresdefault.jpg",
-        "publishedAt": "2026-12-08T04:30:32Z",
-        "url": "https://www.youtube.com/watch?v=fE9uJx2eHmQ",
         "category": "review"
       }
     ],
@@ -57,6 +57,14 @@
     ],
     "latestTop10": [
       {
+        "id": "ySkGeN6t9dE",
+        "title": "국밥 값으로 주말 통째로 지워버리는 스팀 갓겜 모음",
+        "thumbnail": "https://i.ytimg.com/vi/ySkGeN6t9dE/maxresdefault.jpg",
+        "publishedAt": "2026-12-13T04:30:09Z",
+        "url": "https://www.youtube.com/watch?v=ySkGeN6t9dE",
+        "category": "top10"
+      },
+      {
         "id": "cDp1peNuOJI",
         "title": "압긍 96% 믿고 샀다 2시간 만에 손절? 진짜 밤샘할 스팀 게임 추천",
         "thumbnail": "https://i.ytimg.com/vi/cDp1peNuOJI/maxresdefault.jpg",
@@ -70,14 +78,6 @@
         "thumbnail": "https://i.ytimg.com/vi/3_N8OpoYBmA/maxresdefault.jpg",
         "publishedAt": "2026-12-05T02:30:13Z",
         "url": "https://www.youtube.com/watch?v=3_N8OpoYBmA",
-        "category": "top10"
-      },
-      {
-        "id": "IkGiacV_ISg",
-        "title": "맨날 똑같은 게임 지겹죠? 룰부터 갈아엎은 스팀 게임 TOP 10",
-        "thumbnail": "https://i.ytimg.com/vi/IkGiacV_ISg/maxresdefault.jpg",
-        "publishedAt": "2026-12-03T04:30:14Z",
-        "url": "https://www.youtube.com/watch?v=IkGiacV_ISg",
         "category": "top10"
       }
     ]
