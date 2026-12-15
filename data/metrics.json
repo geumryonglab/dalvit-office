@@ -1,12 +1,20 @@
 {
   "auto": {
-    "viewCount": 385617,
-    "videoCount": 216,
-    "updatedAt": "2026-12-14T19:16:40+09:00",
+    "viewCount": 389498,
+    "videoCount": 218,
+    "updatedAt": "2026-12-15T13:07:18+09:00",
     "latestVideos": [
       {
+        "id": "Ju9K_-KmWcY",
+        "title": "방송 끄려던 순간 해외 개발자가 직접 등판한 스팀 신작 | 앱덕터블즈",
+        "thumbnail": "https://i.ytimg.com/vi/Ju9K_-KmWcY/maxresdefault.jpg",
+        "publishedAt": "2026-12-15T02:45:07Z",
+        "url": "https://www.youtube.com/watch?v=Ju9K_-KmWcY",
+        "category": "review"
+      },
+      {
         "id": "ySkGeN6t9dE",
-        "title": "국밥 값으로 주말 통째로 지워버리는 스팀 갓겜 모음",
+        "title": "커피 값인데 1위 정체 보고 바로 결제한 스팀 게임들",
         "thumbnail": "https://i.ytimg.com/vi/ySkGeN6t9dE/maxresdefault.jpg",
         "publishedAt": "2026-12-13T04:30:09Z",
         "url": "https://www.youtube.com/watch?v=ySkGeN6t9dE",
@@ -19,17 +27,17 @@
         "publishedAt": "2026-12-10T04:30:38Z",
         "url": "https://www.youtube.com/watch?v=cDp1peNuOJI",
         "category": "top10"
-      },
-      {
-        "id": "vwneG6VflTU",
-        "title": "예뻐서 골랐다가 보스전 피눈물 흘린 신캐 후기 | 슬래시제로(SlashZero) 스텔라",
-        "thumbnail": "https://i.ytimg.com/vi/vwneG6VflTU/maxresdefault.jpg",
-        "publishedAt": "2026-12-09T04:30:01Z",
-        "url": "https://www.youtube.com/watch?v=vwneG6VflTU",
-        "category": "review"
       }
     ],
     "latestReviews": [
+      {
+        "id": "Ju9K_-KmWcY",
+        "title": "방송 끄려던 순간 해외 개발자가 직접 등판한 스팀 신작 | 앱덕터블즈",
+        "thumbnail": "https://i.ytimg.com/vi/Ju9K_-KmWcY/maxresdefault.jpg",
+        "publishedAt": "2026-12-15T02:45:07Z",
+        "url": "https://www.youtube.com/watch?v=Ju9K_-KmWcY",
+        "category": "review"
+      },
       {
         "id": "vwneG6VflTU",
         "title": "예뻐서 골랐다가 보스전 피눈물 흘린 신캐 후기 | 슬래시제로(SlashZero) 스텔라",
@@ -45,20 +53,12 @@
         "publishedAt": "2026-12-08T04:30:32Z",
         "url": "https://www.youtube.com/watch?v=fE9uJx2eHmQ",
         "category": "review"
-      },
-      {
-        "id": "dQGCDaHgDLc",
-        "title": "혼자 8시간 삽질하다 친구랑 켜니 갓겜 [래틀크루]",
-        "thumbnail": "https://i.ytimg.com/vi/dQGCDaHgDLc/maxresdefault.jpg",
-        "publishedAt": "2026-12-06T08:00:02Z",
-        "url": "https://www.youtube.com/watch?v=dQGCDaHgDLc",
-        "category": "review"
       }
     ],
     "latestTop10": [
       {
         "id": "ySkGeN6t9dE",
-        "title": "국밥 값으로 주말 통째로 지워버리는 스팀 갓겜 모음",
+        "title": "커피 값인데 1위 정체 보고 바로 결제한 스팀 게임들",
         "thumbnail": "https://i.ytimg.com/vi/ySkGeN6t9dE/maxresdefault.jpg",
         "publishedAt": "2026-12-13T04:30:09Z",
         "url": "https://www.youtube.com/watch?v=ySkGeN6t9dE",
