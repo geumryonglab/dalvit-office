@@ -1,12 +1,20 @@
 {
   "auto": {
-    "viewCount": 400708,
-    "videoCount": 220,
-    "updatedAt": "2026-12-17T11:52:36+09:00",
+    "viewCount": 402217,
+    "videoCount": 222,
+    "updatedAt": "2026-12-17T23:40:35+09:00",
     "latestVideos": [
       {
+        "id": "K5wrZTbSe6w",
+        "title": "스팀 로그라이크 다 뒤져보고 실패 없는 10개만 골랐습니다",
+        "thumbnail": "https://i.ytimg.com/vi/K5wrZTbSe6w/maxresdefault.jpg",
+        "publishedAt": "2026-12-17T04:00:40Z",
+        "url": "https://www.youtube.com/watch?v=K5wrZTbSe6w",
+        "category": "top10"
+      },
+      {
         "id": "Ju9K_-KmWcY",
-        "title": "방송 끄려던 순간 해외 개발자가 직접 등판한 스팀 신작 | 앱덕터블즈",
+        "title": "초반 30분 빡쳤다가 새벽 3시까지 못 끈 $5.59 스팀 신작 | 앱덕터블즈",
         "thumbnail": "https://i.ytimg.com/vi/Ju9K_-KmWcY/maxresdefault.jpg",
         "publishedAt": "2026-12-15T02:45:07Z",
         "url": "https://www.youtube.com/watch?v=Ju9K_-KmWcY",
@@ -19,20 +27,12 @@
         "publishedAt": "2026-12-13T04:30:09Z",
         "url": "https://www.youtube.com/watch?v=ySkGeN6t9dE",
         "category": "top10"
-      },
-      {
-        "id": "cDp1peNuOJI",
-        "title": "압긍 96% 믿고 샀다 2시간 만에 손절? 진짜 밤샘할 스팀 게임 추천",
-        "thumbnail": "https://i.ytimg.com/vi/cDp1peNuOJI/maxresdefault.jpg",
-        "publishedAt": "2026-12-10T04:30:38Z",
-        "url": "https://www.youtube.com/watch?v=cDp1peNuOJI",
-        "category": "top10"
       }
     ],
     "latestReviews": [
       {
         "id": "Ju9K_-KmWcY",
-        "title": "방송 끄려던 순간 해외 개발자가 직접 등판한 스팀 신작 | 앱덕터블즈",
+        "title": "초반 30분 빡쳤다가 새벽 3시까지 못 끈 $5.59 스팀 신작 | 앱덕터블즈",
         "thumbnail": "https://i.ytimg.com/vi/Ju9K_-KmWcY/maxresdefault.jpg",
         "publishedAt": "2026-12-15T02:45:07Z",
         "url": "https://www.youtube.com/watch?v=Ju9K_-KmWcY",
@@ -57,6 +57,14 @@
     ],
     "latestTop10": [
       {
+        "id": "K5wrZTbSe6w",
+        "title": "스팀 로그라이크 다 뒤져보고 실패 없는 10개만 골랐습니다",
+        "thumbnail": "https://i.ytimg.com/vi/K5wrZTbSe6w/maxresdefault.jpg",
+        "publishedAt": "2026-12-17T04:00:40Z",
+        "url": "https://www.youtube.com/watch?v=K5wrZTbSe6w",
+        "category": "top10"
+      },
+      {
         "id": "ySkGeN6t9dE",
         "title": "커피 값인데 1위 정체 보고 바로 결제한 스팀 게임들",
         "thumbnail": "https://i.ytimg.com/vi/ySkGeN6t9dE/maxresdefault.jpg",
@@ -70,14 +78,6 @@
         "thumbnail": "https://i.ytimg.com/vi/cDp1peNuOJI/maxresdefault.jpg",
         "publishedAt": "2026-12-10T04:30:38Z",
         "url": "https://www.youtube.com/watch?v=cDp1peNuOJI",
-        "category": "top10"
-      },
-      {
-        "id": "3_N8OpoYBmA",
-        "title": "할 게임 없다더니 대반전?! 조용히 반응 터진 정식 출시 신작 총정리",
-        "thumbnail": "https://i.ytimg.com/vi/3_N8OpoYBmA/maxresdefault.jpg",
-        "publishedAt": "2026-12-05T02:30:13Z",
-        "url": "https://www.youtube.com/watch?v=3_N8OpoYBmA",
         "category": "top10"
       }
     ]
