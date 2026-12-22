@@ -1,9 +1,17 @@
 {
   "auto": {
     "viewCount": 427407,
-    "videoCount": 224,
-    "updatedAt": "2026-12-22T02:18:51+09:00",
+    "videoCount": 226,
+    "updatedAt": "2026-12-22T12:34:16+09:00",
     "latestVideos": [
+      {
+        "id": "qxNCp2Kun18",
+        "title": "1위는 예구했습니다｜2027 상반기 스팀 기대작 TOP10",
+        "thumbnail": "https://i.ytimg.com/vi/qxNCp2Kun18/maxresdefault.jpg",
+        "publishedAt": "2026-12-22T03:00:15Z",
+        "url": "https://www.youtube.com/watch?v=qxNCp2Kun18",
+        "category": "top10"
+      },
       {
         "id": "K5wrZTbSe6w",
         "title": "2시간 환불 컷 걱정 없는 스팀 영구 성장 게임 10선",
@@ -19,14 +27,6 @@
         "publishedAt": "2026-12-15T02:45:07Z",
         "url": "https://www.youtube.com/watch?v=Ju9K_-KmWcY",
         "category": "review"
-      },
-      {
-        "id": "ySkGeN6t9dE",
-        "title": "커피 값인데 1위 정체 보고 바로 결제한 스팀 게임들",
-        "thumbnail": "https://i.ytimg.com/vi/ySkGeN6t9dE/maxresdefault.jpg",
-        "publishedAt": "2026-12-13T04:30:09Z",
-        "url": "https://www.youtube.com/watch?v=ySkGeN6t9dE",
-        "category": "top10"
       }
     ],
     "latestReviews": [
@@ -57,6 +57,14 @@
     ],
     "latestTop10": [
       {
+        "id": "qxNCp2Kun18",
+        "title": "1위는 예구했습니다｜2027 상반기 스팀 기대작 TOP10",
+        "thumbnail": "https://i.ytimg.com/vi/qxNCp2Kun18/maxresdefault.jpg",
+        "publishedAt": "2026-12-22T03:00:15Z",
+        "url": "https://www.youtube.com/watch?v=qxNCp2Kun18",
+        "category": "top10"
+      },
+      {
         "id": "K5wrZTbSe6w",
         "title": "2시간 환불 컷 걱정 없는 스팀 영구 성장 게임 10선",
         "thumbnail": "https://i.ytimg.com/vi/K5wrZTbSe6w/maxresdefault.jpg",
@@ -70,14 +78,6 @@
         "thumbnail": "https://i.ytimg.com/vi/ySkGeN6t9dE/maxresdefault.jpg",
         "publishedAt": "2026-12-13T04:30:09Z",
         "url": "https://www.youtube.com/watch?v=ySkGeN6t9dE",
-        "category": "top10"
-      },
-      {
-        "id": "cDp1peNuOJI",
-        "title": "압긍 96% 믿고 샀다 2시간 만에 손절? 진짜 밤샘할 스팀 게임 추천",
-        "thumbnail": "https://i.ytimg.com/vi/cDp1peNuOJI/maxresdefault.jpg",
-        "publishedAt": "2026-12-10T04:30:38Z",
-        "url": "https://www.youtube.com/watch?v=cDp1peNuOJI",
         "category": "top10"
       }
     ]
