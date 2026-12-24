@@ -1,9 +1,17 @@
 {
   "auto": {
-    "viewCount": 435330,
-    "videoCount": 228,
-    "updatedAt": "2026-12-24T00:16:51+09:00",
+    "viewCount": 436545,
+    "videoCount": 230,
+    "updatedAt": "2026-12-24T11:56:28+09:00",
     "latestVideos": [
+      {
+        "id": "o0phgFDwP1s",
+        "title": "서든스트라이크가 떠오른 현대전 RTS｜디필레이드 리뷰",
+        "thumbnail": "https://i.ytimg.com/vi/o0phgFDwP1s/maxresdefault.jpg",
+        "publishedAt": "2026-12-24T01:30:06Z",
+        "url": "https://www.youtube.com/watch?v=o0phgFDwP1s",
+        "category": "review"
+      },
       {
         "id": "qxNCp2Kun18",
         "title": "1위는 예구했습니다｜2027 상반기 스팀 기대작 TOP10",
@@ -19,17 +27,17 @@
         "publishedAt": "2026-12-17T04:00:40Z",
         "url": "https://www.youtube.com/watch?v=K5wrZTbSe6w",
         "category": "top10"
-      },
-      {
-        "id": "Ju9K_-KmWcY",
-        "title": "초반 30분 빡쳤다가 새벽 3시까지 못 끈 $5.59 스팀 신작 | 앱덕터블즈",
-        "thumbnail": "https://i.ytimg.com/vi/Ju9K_-KmWcY/maxresdefault.jpg",
-        "publishedAt": "2026-12-15T02:45:07Z",
-        "url": "https://www.youtube.com/watch?v=Ju9K_-KmWcY",
-        "category": "review"
       }
     ],
     "latestReviews": [
+      {
+        "id": "o0phgFDwP1s",
+        "title": "서든스트라이크가 떠오른 현대전 RTS｜디필레이드 리뷰",
+        "thumbnail": "https://i.ytimg.com/vi/o0phgFDwP1s/maxresdefault.jpg",
+        "publishedAt": "2026-12-24T01:30:06Z",
+        "url": "https://www.youtube.com/watch?v=o0phgFDwP1s",
+        "category": "review"
+      },
       {
         "id": "Ju9K_-KmWcY",
         "title": "초반 30분 빡쳤다가 새벽 3시까지 못 끈 $5.59 스팀 신작 | 앱덕터블즈",
@@ -44,14 +52,6 @@
         "thumbnail": "https://i.ytimg.com/vi/vwneG6VflTU/maxresdefault.jpg",
         "publishedAt": "2026-12-09T04:30:01Z",
         "url": "https://www.youtube.com/watch?v=vwneG6VflTU",
-        "category": "review"
-      },
-      {
-        "id": "fE9uJx2eHmQ",
-        "title": "이게 왜 스팀 96% 압긍이지? 미로 깎다 밤새웠습니다.. [엠버워드]",
-        "thumbnail": "https://i.ytimg.com/vi/fE9uJx2eHmQ/maxresdefault.jpg",
-        "publishedAt": "2026-12-08T04:30:32Z",
-        "url": "https://www.youtube.com/watch?v=fE9uJx2eHmQ",
         "category": "review"
       }
     ],
