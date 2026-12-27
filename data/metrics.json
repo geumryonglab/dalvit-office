@@ -1,9 +1,17 @@
 {
   "auto": {
     "viewCount": 493149,
-    "videoCount": 235,
-    "updatedAt": "2026-12-27T10:57:46+09:00",
+    "videoCount": 237,
+    "updatedAt": "2026-12-27T23:53:30+09:00",
     "latestVideos": [
+      {
+        "id": "7mKo7Gfo61o",
+        "title": "딱 5번만 골라보세요｜스팀 겨울 할인 게임 10선",
+        "thumbnail": "https://i.ytimg.com/vi/7mKo7Gfo61o/maxresdefault.jpg",
+        "publishedAt": "2026-12-27T03:00:18Z",
+        "url": "https://www.youtube.com/watch?v=7mKo7Gfo61o",
+        "category": "top10"
+      },
       {
         "id": "o0phgFDwP1s",
         "title": "진짜 재밌는데 추천하기 망설여지는 RTS｜디필레이드",
@@ -18,14 +26,6 @@
         "thumbnail": "https://i.ytimg.com/vi/qxNCp2Kun18/maxresdefault.jpg",
         "publishedAt": "2026-12-22T03:00:15Z",
         "url": "https://www.youtube.com/watch?v=qxNCp2Kun18",
-        "category": "top10"
-      },
-      {
-        "id": "K5wrZTbSe6w",
-        "title": "2시간 환불 컷 걱정 없는 스팀 영구 성장 게임 10선",
-        "thumbnail": "https://i.ytimg.com/vi/K5wrZTbSe6w/maxresdefault.jpg",
-        "publishedAt": "2026-12-17T04:00:40Z",
-        "url": "https://www.youtube.com/watch?v=K5wrZTbSe6w",
         "category": "top10"
       }
     ],
@@ -57,6 +57,14 @@
     ],
     "latestTop10": [
       {
+        "id": "7mKo7Gfo61o",
+        "title": "딱 5번만 골라보세요｜스팀 겨울 할인 게임 10선",
+        "thumbnail": "https://i.ytimg.com/vi/7mKo7Gfo61o/maxresdefault.jpg",
+        "publishedAt": "2026-12-27T03:00:18Z",
+        "url": "https://www.youtube.com/watch?v=7mKo7Gfo61o",
+        "category": "top10"
+      },
+      {
         "id": "qxNCp2Kun18",
         "title": "1위는 예구했습니다｜2027 상반기 스팀 기대작 TOP10",
         "thumbnail": "https://i.ytimg.com/vi/qxNCp2Kun18/maxresdefault.jpg",
@@ -70,14 +78,6 @@
         "thumbnail": "https://i.ytimg.com/vi/K5wrZTbSe6w/maxresdefault.jpg",
         "publishedAt": "2026-12-17T04:00:40Z",
         "url": "https://www.youtube.com/watch?v=K5wrZTbSe6w",
-        "category": "top10"
-      },
-      {
-        "id": "ySkGeN6t9dE",
-        "title": "커피 값인데 1위 정체 보고 바로 결제한 스팀 게임들",
-        "thumbnail": "https://i.ytimg.com/vi/ySkGeN6t9dE/maxresdefault.jpg",
-        "publishedAt": "2026-12-13T04:30:09Z",
-        "url": "https://www.youtube.com/watch?v=ySkGeN6t9dE",
         "category": "top10"
       }
     ]
