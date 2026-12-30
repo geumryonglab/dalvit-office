@@ -1,9 +1,17 @@
 {
   "auto": {
-    "viewCount": 519096,
-    "videoCount": 239,
-    "updatedAt": "2026-12-30T12:03:12+09:00",
+    "viewCount": 524698,
+    "videoCount": 241,
+    "updatedAt": "2026-12-31T00:43:21+09:00",
     "latestVideos": [
+      {
+        "id": "BmULDH_738c",
+        "title": "이게 1위라고? 2026 핵앤슬래시 연말결산 TOP 10",
+        "thumbnail": "https://i.ytimg.com/vi/BmULDH_738c/maxresdefault.jpg",
+        "publishedAt": "2026-12-30T08:30:20Z",
+        "url": "https://www.youtube.com/watch?v=BmULDH_738c",
+        "category": "top10"
+      },
       {
         "id": "7mKo7Gfo61o",
         "title": "딱 5번만 골라보세요｜스팀 겨울 할인 게임 10선",
@@ -19,14 +27,6 @@
         "publishedAt": "2026-12-24T01:30:06Z",
         "url": "https://www.youtube.com/watch?v=o0phgFDwP1s",
         "category": "review"
-      },
-      {
-        "id": "qxNCp2Kun18",
-        "title": "1위는 예구했습니다｜2027 상반기 스팀 기대작 TOP10",
-        "thumbnail": "https://i.ytimg.com/vi/qxNCp2Kun18/maxresdefault.jpg",
-        "publishedAt": "2026-12-22T03:00:15Z",
-        "url": "https://www.youtube.com/watch?v=qxNCp2Kun18",
-        "category": "top10"
       }
     ],
     "latestReviews": [
@@ -57,6 +57,14 @@
     ],
     "latestTop10": [
       {
+        "id": "BmULDH_738c",
+        "title": "이게 1위라고? 2026 핵앤슬래시 연말결산 TOP 10",
+        "thumbnail": "https://i.ytimg.com/vi/BmULDH_738c/maxresdefault.jpg",
+        "publishedAt": "2026-12-30T08:30:20Z",
+        "url": "https://www.youtube.com/watch?v=BmULDH_738c",
+        "category": "top10"
+      },
+      {
         "id": "7mKo7Gfo61o",
         "title": "딱 5번만 골라보세요｜스팀 겨울 할인 게임 10선",
         "thumbnail": "https://i.ytimg.com/vi/7mKo7Gfo61o/maxresdefault.jpg",
@@ -70,14 +78,6 @@
         "thumbnail": "https://i.ytimg.com/vi/qxNCp2Kun18/maxresdefault.jpg",
         "publishedAt": "2026-12-22T03:00:15Z",
         "url": "https://www.youtube.com/watch?v=qxNCp2Kun18",
-        "category": "top10"
-      },
-      {
-        "id": "K5wrZTbSe6w",
-        "title": "2시간 환불 컷 걱정 없는 스팀 영구 성장 게임 10선",
-        "thumbnail": "https://i.ytimg.com/vi/K5wrZTbSe6w/maxresdefault.jpg",
-        "publishedAt": "2026-12-17T04:00:40Z",
-        "url": "https://www.youtube.com/watch?v=K5wrZTbSe6w",
         "category": "top10"
       }
     ]
