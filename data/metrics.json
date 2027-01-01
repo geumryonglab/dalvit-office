@@ -1,12 +1,20 @@
 {
   "auto": {
     "viewCount": 536432,
-    "videoCount": 242,
-    "updatedAt": "2027-01-01T00:48:26+09:00",
+    "videoCount": 243,
+    "updatedAt": "2027-01-01T12:18:28+09:00",
     "latestVideos": [
       {
+        "id": "2OLxF9ggM7Q",
+        "title": "보급로가 자꾸 끊긴다면? | DEFILADE GAMBIT 공략",
+        "thumbnail": "https://i.ytimg.com/vi/2OLxF9ggM7Q/maxresdefault.jpg",
+        "publishedAt": "2027-01-01T03:00:14Z",
+        "url": "https://www.youtube.com/watch?v=2OLxF9ggM7Q",
+        "category": "review"
+      },
+      {
         "id": "BmULDH_738c",
-        "title": "이게 1위라고? 2026 핵앤슬래시 연말결산 TOP 10",
+        "title": "POE2는 뺐습니다. 2026 핵앤슬래시 연말결산 TOP 10",
         "thumbnail": "https://i.ytimg.com/vi/BmULDH_738c/maxresdefault.jpg",
         "publishedAt": "2026-12-30T08:30:20Z",
         "url": "https://www.youtube.com/watch?v=BmULDH_738c",
@@ -19,17 +27,17 @@
         "publishedAt": "2026-12-27T03:00:18Z",
         "url": "https://www.youtube.com/watch?v=7mKo7Gfo61o",
         "category": "top10"
-      },
-      {
-        "id": "o0phgFDwP1s",
-        "title": "진짜 재밌는데 추천하기 망설여지는 RTS｜디필레이드",
-        "thumbnail": "https://i.ytimg.com/vi/o0phgFDwP1s/maxresdefault.jpg",
-        "publishedAt": "2026-12-24T01:30:06Z",
-        "url": "https://www.youtube.com/watch?v=o0phgFDwP1s",
-        "category": "review"
       }
     ],
     "latestReviews": [
+      {
+        "id": "2OLxF9ggM7Q",
+        "title": "보급로가 자꾸 끊긴다면? | DEFILADE GAMBIT 공략",
+        "thumbnail": "https://i.ytimg.com/vi/2OLxF9ggM7Q/maxresdefault.jpg",
+        "publishedAt": "2027-01-01T03:00:14Z",
+        "url": "https://www.youtube.com/watch?v=2OLxF9ggM7Q",
+        "category": "review"
+      },
       {
         "id": "o0phgFDwP1s",
         "title": "진짜 재밌는데 추천하기 망설여지는 RTS｜디필레이드",
@@ -45,20 +53,12 @@
         "publishedAt": "2026-12-15T02:45:07Z",
         "url": "https://www.youtube.com/watch?v=Ju9K_-KmWcY",
         "category": "review"
-      },
-      {
-        "id": "vwneG6VflTU",
-        "title": "예뻐서 골랐다가 보스전 피눈물 흘린 신캐 후기 | 슬래시제로(SlashZero) 스텔라",
-        "thumbnail": "https://i.ytimg.com/vi/vwneG6VflTU/maxresdefault.jpg",
-        "publishedAt": "2026-12-09T04:30:01Z",
-        "url": "https://www.youtube.com/watch?v=vwneG6VflTU",
-        "category": "review"
       }
     ],
     "latestTop10": [
       {
         "id": "BmULDH_738c",
-        "title": "이게 1위라고? 2026 핵앤슬래시 연말결산 TOP 10",
+        "title": "POE2는 뺐습니다. 2026 핵앤슬래시 연말결산 TOP 10",
         "thumbnail": "https://i.ytimg.com/vi/BmULDH_738c/maxresdefault.jpg",
         "publishedAt": "2026-12-30T08:30:20Z",
         "url": "https://www.youtube.com/watch?v=BmULDH_738c",
